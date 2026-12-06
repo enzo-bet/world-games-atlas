@@ -1,0 +1,45 @@
+FMOD is a proprietary sound effects engine and authoring tool for video games and applications developed by Firelight Technologies, a subsidiary of the Bose Corporation. It is able to play and mix sounds of diverse formats on many operating systems.
+
+
+== Features ==
+The FMOD sound system is supplied as a programmer's API and authoring tool, similar to a digital audio workstation.
+FMOD consists of the following technologies:
+
+FMOD Studio - An audio creation tool for games, designed like a digital audio workstation. Succeeds FMOD Designer.
+FMOD Studio run-time API - A programmer API to interface with FMOD Studio.
+FMOD Studio low-level API - A programmer API that stands alone, with a simple interface for playing sound files, adding special effects and performing 3D sound.
+Legacy products include:
+
+FMOD Ex - The sound playback and mixing engine.
+FMOD Designer 2010 - An audio designer tool used for authoring complex sound events and music for playback.
+FMOD Event Player - An auditioning tool in conjunction with FMOD Designer 2010.
+The FMOD sound system has an advanced plugin architecture that can be used to extend the support of audio formats or to develop new output types, e.g. for streaming.
+
+
+== Licensing ==
+FMOD is available under multiple license schemes:
+
+FMOD Non-Commercial License, which allows software not intended for commercial distribution to use FMOD for free.
+FMOD Indie License, a bottom level license for software intended for commercial distribution, with development budgets less than US$600k.
+FMOD Basic License, a mid-level license for software intended for commercial distribution, with development budgets between US$600k and US$1.8m.
+FMOD Premium License, a top level license for software intended for commercial distribution, with development budgets over US$1.8m.
+
+
+== Support ==
+
+
+=== Platforms ===
+FMOD is written in portable C++, and can thus run on many different PC, mobile and gaming console platforms including: Microsoft Windows (x86 and x86-64), macOS, iOS, Linux (x86 and x86-64), Android, BlackBerry, Wii, Wii U, 3DS, Nintendo Switch, Xbox, Xbox 360, Xbox One, PlayStation 2, PlayStation 3, PlayStation 4, PlayStation 5, PlayStation Portable, PlayStation Vita, Google Native Client and OpenHarmony-based platforms.
+FMOD contains support for AMD TrueAudio, and Sound Blaster hardware acceleration.
+
+
+=== File formats ===
+FMOD can play back the following audio formats: AIFF, ASF, ASX, BANK (FMOD's sample and metadata format) DLS, FLAC, FSB (FMOD's sample bank format), IT, M3U, MIDI, MOD, MP2, MP3, Ogg Vorbis, PLS, S3M, VAG (PS2/PSP format), WAV, WAX (Windows Media Audio Redirector), WMA, XM, XMA (only on the Xbox 360), as well as raw audio data.
+
+
+=== Game engines ===
+FMOD has been used in the following video game engines:
+
+
+== Games using FMOD ==
+FMOD has been used in many high-profile commercial games since release; this is a partial list.

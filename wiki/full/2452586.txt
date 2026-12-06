@@ -1,0 +1,470 @@
+Trictrac  (also tric trac or tric-trac) is a French or Austrian board game of skill and chance for two players that is played with dice on a game board similar, but not identical, to that of backgammon (the difference being that the edges of a true trictrac board are perforated for score-marking purposes). Though its national origin is uncertain, it was "the classic tables game" of France in the way that backgammon is in the English-speaking world, and has additionally been known to be played in Austria, Denmark, Spain, and Sweden.
+Trictrac's gaming interest lies in its multiple combinations, the importance of decision-making and its comprehensive rules which have been well documented and remained stable since the early 17th century. It requires constant attention from the players whether or not it is their turn. Its vocabulary, which is very rich, frequently occurs in French literature.
+The object of the game is not to get out the men as quickly as possible as in jacquet or backgammon, but to score as many points as possible. The game usually ends before all the men have been borne off, and often before any of them have.
+From this point onward, in spite of the existence of numerous computer and mobile implementations, trictrac will predominantly be discussed as if it were an over-the-board game; certain social niceties and penalties simply do not make sense when playing on anything but a live board. While these things do need to be mentioned for the sake of those who do wish to play in an analogue environment, in no case does their presence or absence detract from the game itself to any degree.
+
+
+== Equipment ==
+
+The full complement of equipment needed to play all variants of trictrac comprises:
+
+A board (tablier or trictrac), similar to that of backgammon, but with twenty-four holes drilled in the rails (bandes) forming the longer edges of the board at the base of each of the twenty-four points (flèches = "arrows") and three more holes in each end rail of the board. The players' side rails each have twelve holes, the end rails only three. The centre bar of the board between the left and right halves is also known as the 'bridge' (pont);
+Thirty tablemen (dames = "ladies", tables = "tables", or bois = "wood") of which fifteen are black (noires) and fifteen white (blanches);
+Two dice (dés) and two dice cups (cornets);
+Three identical discs (bredouilles in the plural), called jetons ("tokens") of which one, the "lurch token", is called the bredouille (in the singular);
+Four pairs of pegs (fichets), each pair in a different colour, which progress along the twelve holes of the side rails; of these, one pair should be double-ended. (Gold, silver, black, and gold-silver will be assumed here.)
+Five tokens identical to the jetons but pierced with holes large enough to accommodate the fichets, called, by analogy, neckties (cravates) or ruffs (fraises). A set of five plain washers will suffice.
+A small flag called the banner (étendard) or, literally, pavilion (pavillon).
+Three boxes of European gaming chips, each box containing chips of a different colour, in three denominations each, distinguished by shape: round jetons [jetons], square markers [contrats], and fish-shaped fish [fiches].
+
+This set of equipment represents a ceiling; for the oldest and most basic (à douze trous = "twelve-hole", l'ancien trictrac = "the old trictrac", or jeu de curé = "vicar's game") form of trictrac, some of this is not used (notably, three out of the four pairs of pegs, four out of five neckties, and the gaming chips), and for the later Austrian variation (trictrac à écrire), some equipment still goes unused.
+The jetons must not be confused with the score-marking tokens also described above; the French language fails to disambiguate, leaving this to be understood in context. (Oftentimes, such jetons, marked with the logos of breweries and distilleries, are given away in hospitality establishments as promotional ephemera; their nature makes them inherently disposable in stark contrast to the durable gaming material heretofore described.)
+
+Nonetheless, beyond the banner and the double-ended pair of pegs, there is very little in the way of equipment that is unique to trictrac, and improvisation has demonstrably been common practice since the 17th century: it is suggested in a number of the treatises that money (coins) is acceptable for the tokens and neckties,, that a rolled-up scrap of paper or bundle of silk thread makes a decent-enough "peg", and that the board be drilled with twelve holes as seen in the pictures. The pegs are shared with cribbage; the jetons with an assortment of European games (of which noteworthy are Nain Jaune, Belote, Piquet, Ombre, Mistigri, Danish Tarok, Boston and Vira); and the dice, tablemen, and board with all tables games (particularly backgammon).
+The word table was the original term used in the French language to designate a man in the game. The name dame became commonplace during the 17th century but that of table remained in several expressions in the game; notably, the expressions jan de deux tables and jan de six tables refer to tablemen, not halves or quadrants of the board (a subtlety sometimes missed by historical translations).
+
+
+=== The board ===
+Tables boards are largely similar, save for a number of minor differences that speak to the games being played thereon. Because, in backgammon, verquere, and bräde (the modern descendant of verquere), pieces hit go to the bar, backgammon and bräde boards both have a deliberately wide bar. Boards for verquere and bräde, however, tend to be in a 2:1 ratio of width to length when open, and thus have extremely short points by comparison with backgammon boards (to the point that, without further inspection, one often can't tell the number of men on a point, only its parity). The more modern style of backgammon board, as popularised in the United States, also tends to come with a so-called doubling cube and have storage for men that have been borne off. 
+Jacquet (also known as mültezim), plakoto (also known as mahbousa), and fevga (also known as tapa) have no hitting at all, but aside from the case of France during a mid-20th century fad, these games (otherwise popular in Greece, Bulgaria, Lebanon, and Syria) are often played in rotation with backgammon, and are therefore played on backgammon boards. Boards intended only for jacquet (as were made in the tens of thousands during the aforementioned fad) tend to have a far narrower bar than do boards for backgammon and bräde.
+A trictrac board is most similar to the jacquet board that it later spawned, but has an approximately 1/8" or 3/16" hole drilled in the top of the side rail at the midpoint of each triangular point for a total of twelve holes per long side, and a further three holes drilled near the centre of each end rail (one a quarter of the way down, one in the middle, and one three-quarters of the way down). This allows the playing of not only trictrac itself, but all the aforementioned games to boot (though some trictrac boards do have very slender centre bars; the bar has a significance in this game, and must be present unlike in some tables games—including jacquet—but it is not a location to which men are ever sent).
+In fact, much historical trictrac literature (le Charpentier, Guiton, Lepeintre q.v.) includes sections on how to play these other games and specifically instructs players to play them "sur un trictrac" – that is, on a trictrac board. The complexity of these games relative to one another is laid bare by the fact that 87 pages of the Charpentier (as published in the anthology L'Académie des Jeux) are devoted to trictrac, while verquere (a rather complex tables game in its own right) is given 14. The advice given in the Charpentier still essentially holds: if one wishes to play all tables games, the board that comes second to none in its adaptability is that designed for trictrac.
+
+
+== Rules ==
+
+
+=== Preparation ===
+The allocation of the men and seating may be by mutual agreement or drawing lots. Once those are decided, the players place their men in three or four piles on their talon on their own side of the board. The player whose talon is to the right moves the men clockwise; the other player moves them anticlockwise. Each player places a peg (fichet) in the hole in the end rail nearest the talon. The banner (étendard) goes in the hole in the middle, between the two pegs. The three holes in the opposite end rail are not used. The three tokens are lined up against the end rail between the two talons.
+
+
+==== Vocabulary ====
+
+
+===== Numbering of points =====
+
+During the four centuries that trictrac has been known to be played, no system for the numbering of points has become universal. Three numbering conventions are considered particularly noteworthy:
+
+That used by Charpentier and Guiton, numbering each player's talon where the pieces are arranged at the beginning of each relevé (the space between occurrences of the men being picked up and reset to start—akin to a game in tennis) as T or 0, then 1 to 11;
+That used by Malfilâtre, numbering each player's talon as 1, then 2 to 12;
+That introduced by Magriel, numbering the current player's talon as 1, then 2 to 12, and progressing boustrophedonically down the other side of the board, ending at the opponent's talon, which is numbered 24. See Backgammon notation.
+Confusion between the former and the two latter is liable to introduce off-by-one errors; it is therefore crucial to note that this article uses Guiton's numbering. Absolute point names (q.v.) eliminate ambiguity entirely: the coin de repos is always the coin de repos, irrespective of whether it is numbered "Black's 11", "Black's 12", or "the 12-point".
+Other notations have been devised by various authors; their use is now to be regarded as obsolete. Lepeintre used a system almost identical to Magriel's, save that points are lettered from A to Y (omitting W) rather than numbered; Soumille used a similar system, but with only the 23 letters of the Latin alphabet (counting I and J, as well as U and V, as one letter each, and omitting W), to which he appended ampersand.
+
+
+===== Absolute naming of points =====
+Certain points have been given names:
+
+point T: talon (talon);
+point 5: businessman's corner (coin bourgeois, Bürgerwinkel in German);
+point 6: sometimes also called businessman's corner;
+point 7: Devil's corner (coin du Diable);
+point 10: schoolboy's point (case de l'écolier), Travanet's point, or "the Travanet" (sometimes spelled Travanais);
+point 11: rest corner, grand corner, or "the corner" (coin de repos, grand coin, or coin).
+Points 9, 10, and 11 are together known as jacket, waistcoat, and trousers (habit, veste, et culotte).
+
+
+===== Foregame and aftergame =====
+The men travel a circuit (marche), first along the player's side of the board from the talon to the rest corner, then along the opponent's, or adverse, side from the adverse rest corner to the adverse talon, before being borne off the board. Each half of the route has a name:
+
+Foregame (jeu ordinaire): the movement of men along the home side of the board from the talon to the rest corner;
+Aftergame (jeu de retour): the movement of men along the adverse side of the board from the adverse rest corner to the adverse talon. As soon as a player moves a man onto the opponent's half of the board, that man is said to have progressed to the aftergame (passer au retour).
+As in backgammon and opposite to jacquet, play is contrariwise.
+
+
+==== Blots, full points, and vulnerability ====
+To make, bind, or close a point [faire une case], or to cover a blot: to have a minimum of two men on the same point;
+A blot, a singleton, or a half-point [demi-case]: a single man on a point;
+A made, closed, bound, or full point [case]: two or more men sharing the same point;
+A builder [surcase]: any additional man added to a full point. A point can hold up to thirteen builders.
+To expose oneself [s'exposer] or to show oneself [se montrer]: to remove all men save one from a point.
+As in backgammon, full points are considered invulnerable and half-points are considered vulnerable. Unlike backgammon, vulnerability is relative (being considered in terms of true hits only), mathematically continuous, and two-dimensional (on axes of probability of occurrence and upside-to-downside risk). A full point alone cannot participate in false hits (one of the most frequent methods to score) and must be accompanied by a half-point. A half-point ahead of all full points (i.e. furthest from the talon) is vulnerable to true hits without at all being 'vulnerable' to (i.e. subject to) false hits; this might be called a relative pessimum (that is, a downside-to-upside ratio of some number γ to zero). If it is seven points away from any of the opponent's men, its probabilistic vulnerability is at a maximum (that is, it is more likely than unlikely to be hit). Thus, the skilful deployment of full and half-points forms a great deal of the strategic interest of the game.
+N.B.: Trictrac is a 'hitting game', but its hits are purely notional or virtual (akin to a legal fiction), such that hit blots do not move anywhere but instead provide scoring opportunities only.
+
+
+==== Divisions of the board ====
+Each side (compartiment) of a trictrac board has two quadrants or quarters (tables). Each player thus has two home quadrants called the:
+
+Petit Jan: the side with points from T to 5;
+Grand Jan: the side with points from 6 to 11.
+
+
+==== Lead ====
+Two methods are used to determine which of the two players has the lead (primauté):
+
+Coupe et dés: one of the players throws the dice from the cup against the opposing player's rail, calling "coupe et dés" (cup and dice). The player nearer the higher die goes first, moving his men based on that first die roll. If doubles are rolled or the two dice are the same distance from a player's rail, the dice are re-rolled in similar fashion. Thus, the player with the lead can never start with doubles. However, the first move only requires one dice throw.
+Simultaneous roll: each player throws a die or both dice, in turn, and the one with the highest pip count has the lead and re-rolls the two dice for the first move of the match [partie]. This allows both players the opportunity to start with doubles, but means there are three dice throws before the first turn starts.
+
+
+=== Play ===
+
+In turn, each player announces the pips on the dice rolled, then the points scored and finally moves the men. Once a man is touched, the player may not change the announced points and the opponent can 'send him to school' (i.e. award him or her a penalty) for any errors made.
+As soon as the men have been moved and before the next turn, the opponent must also score any points due from the current turn. If the opponent miscounts and rolls the dice for the next turn, the first player can send the opponent to school. A dice roll is a doublet (doublet) or doubles (coup double) if the two numbers are the same, and a singleton or singles (coup simple) if they are different. Single rolls are announced highest number first: e.g. "six-and-four" or "three-and-ace" (the one is always called ace).
+In the French and Spanish languages, double rolls have individual names. In the case of French, most of them descend from Old French dual or Latin masculine plural distributive numerals:
+
+double Aces: ambesas (or its contraction besas or corruption beset) from Old French ambes meaning both;
+double 2s: binet (from Latin bini), ambesdeux (from Old French), doublé;
+double 3s: ternes (from Latin terni);
+double 4s: quaternes or quarnes (from Latin quaterni), occasionally corrupted to carmes;
+double 5s: quines (from Latin quini);
+double 6s: sonnez (from the traditional French pronunciation of Latin senis).
+(In Spanish, these names are, in ascending order, ambiás, doble dos, terno, cuaderno, quina, tocad.)
+These names give rise to numerous playful rhyming expressions used in their place: for example ambesas ne font grand fracas; double deuil (punning on double deux, double 2s), tous les deux [quelquefois] heureux (punning on tous les deux, all 2s) or even tous les Dieux; lanternes; quines, grise mine and qui ne me font pas les garçons; s'il éclate for 6-4 (six et quatre), etc., with these often being improvised during play. The fact that one expression for double 2s refers to funerary grief (suggesting misfortune) and the other to 'all the Gods' (suggesting excellent fortune) betrays a conclusion left as a puzzle for the reader.
+In languages other than French or Spanish (such as German, Danish, and Swedish), these names are not used, and they are announced in the same format as singles (i.e. "six-and-six" in the given language) or, for example, as "six-all". "Ambsace", the English for ambesas, exists but is archaic; non-French languages also historically used French-derived numbers for singles (these being ace, deuce, trey, cater, cinque, and sice in English, but this usage is obsolescent). Nonetheless, given the vast amount of literature in that language, and its relative paucity in the others, the French nomenclature is given here for clarity. 
+
+
+=== Moves ===
+The following rules apply to moving the men:
+
+For each die a man may be moved by the number of points equal to the number of pips on the die. In order for a move to be possible, the end point must not be blocked by an opponent's man.
+If a player decides to move a man the total number of pips on both dice, called "playing all-for-one" (jouer tout d'une), both the end point and the intermediate point or points must not be blocked by one or more adverse men.
+Doubles are not played twice (as they are in backgammon). With doubles, it is only possible to move a maximum of two men, each by the value of one die. That being said, doubles frequently provide a score multiplier (typically 1.5x) by way of compensation, and are thus hardly meaningless.
+The rules on occupying rest corners and moving men in the aftergame must also be respected.
+The overarching rule is that the pips of both dice must be used to move men when possible. If not possible, the higher one must be used if possible, otherwise the lower one. If neither can be used, a player misses a turn.
+The touch-move rule is fully in effect (given in French as "bois touché, bois joué") unless the player has announced beforehand: "I adjust" (j'adoube). Adjusting is used in trictrac to arrange men and must only be used to correct a misaligned man or move one slightly to see the colour of the point below.
+A "foul" (fausse case) occurs when a man has been illegally moved. In the event of a foul, the opponent may choose where the wrongly moved man is to be placed. Playing all-for-one is sometimes denoted by the conventional French abbreviation TD; likewise, using both dice to move exactly two men from the talon, called playing all-down [tout à bas], is denoted by the abbreviation TAB.
+
+
+=== Dice throws ===
+
+The following rules apply to dice throws, also called dice rolls:
+
+On a dice roll:
+A flat die resting on a man is valid;
+A cocked die resting on a man or a board rail is valid if accepted by both players. Otherwise, the player who views it as valid must place a third die on top and if this 'witness die' does not slide off, the tested die is valid;
+a die completely or partially on a token is valid;
+a die that has jumped into the other compartment is valid, provided the above conditions are met;
+a die outside the board or on one of its rails is invalid;
+a die ending up on another is invalid.
+When a die is invalid, the player must re-roll both.
+If a player rolls before the opponent has finished moving men, the dice are valid and the opponent may finish moving without being penalised for a foul, since the first player has already started the next turn;
+If a player rolls the dice and they touch the opponent's hand after the opponent has finished moving men, the player may adjudge the move valid or not as desired.
+
+
+==== The dice ====
+Old dice carved from ivory or bone had imperfect faces and did not roll well. This same caveat applies to some modern precision dice for a different reason: they have perfectly flat faces but intentionally sharp edges. To improve random chance, both should be thrown against the opposite rail of the board using the same method as in craps, particularly if a dice cup outfitted with a lip is not being used.
+Dice with rounded corners may, in the interest of noise reduction, be rolled straight onto the board—particularly in friendly play—if the players mutually agree.
+
+
+==== Broken die ====
+Today, a die is said to be "broken" (cassé) when it is severely tilted. This was not always the case: there was one rule for a broken die, and another for a cocked (tilted) die. The dice could break due because they were mostly made of bone and were thrown quite violently against the opposite rail of the board. If a die broke in two and only one man showed its points, the throw was good.
+
+
+=== Rest corners ===
+A player's rest corner (coin de repos) is point number 11. Its occupation and release are subject to the following rules:
+
+To place more than two men on a rest corner, the player whose corner it is must first take it with two men simultaneously. The rest corner may then receive extra men – one by one or two by two – during subsequent throws;
+Taking the corner is not compulsory unless it is the only legal move possible;
+To release the rest corner, all builders (extra men) are moved off first, and then the last two are removed on the same dice throw;
+A player may retake the rest corner having released it;
+A player may never take the opponent's rest corner;
+An empty rest corner – of either player – may be used as an intermediate point when moving a man by the sum of two dice.
+There are two ways to take a rest corner:
+
+"By effect" (par effet) by placing two men directly on it. This is also called taking it "naturally" (naturellement) or "directly" (directement);
+"By force" (par puissance), by being able to move two men directly to the unoccupied rest corner of the opponent. In the same turn, the player moves the two men to the opponent's rest corner and then immediately to his or her own rest corner.
+Further rules apply to taking the rest corner:
+
+Extra men may be added to the rest corner by effect but not by force;
+If a rest corner can be taken either by force or by effect, it must be taken by effect.
+Taking a rest corner does not (by itself) score.
+From a tactical point of view, to have more chances of taking one's rest corner, it is worth having one or two builders (extra men) on points 5 and 6 while the opponent's corner is still empty, but when the opponent has taken it, it is better not to have too many on point 6. Under these conditions, these builders enable a die throw of six to be used. Such advantageous positions for taking the rest corner are the posited etymological origin for the term businessman's corner, applied to points 5 and (sometimes) 6.
+
+
+=== Points, holes and jans ===
+A match (partie entière or tour) in trictrac is played over a number of holes (parties simples or, more commonly, trous). In the vicar's game, this number is twelve; in trictrac à écrire and in trictrac combiné, it is an indeterminate number greater than six (the determinate number, to which the entire match is played and which is agreed upon beforehand, is that of marks [marqués]).
+Each time a player scores one or more holes, the corresponding peg is moved along the side rail of the board. The first hole is marked at the base of the talon, the twelfth at the base of the rest corner. In the vicar's game, when the peg of either player reaches the twelfth hole, the match is over and that player wins.
+To score a hole a player must score twelve points. These points are earned in game situations called jans, in hitting (battre; a battue is a hit), but also from bearing off all of a player's men and from the opponent's point-counting errors called "schools" (écoles).
+Keeping track of the points scored is done on the board itself using three tokens, initially placed between the two talons against the end rail. This initial position corresponds to zero points.
+
+
+==== Point scoring ====
+
+Trictrac points are always scored in pairs, the score being indicated by placing a token at the following locations (see diagram – right):
+
+2 points: by the tip of point 1 (on the side nearest point 2);
+4 points: by the tip of point 3 (on the side nearest point 4);
+6 points: by the tip of point 5 (on the side nearest the bridge);
+8 points: by the tip of point 6 (on the side nearest the bridge);
+10 points: by the tip of point 11 (on the side nearest the end rail);
+12 points: at the start position between the two talons (a hole having been scored).
+For example, Michelle has 6 points, her token is by the tip of point 5 on the side nearest the bridge (i.e. centre bar). If she scores 4 more points she moves her token to the tip of point 11 on the side by the end rail, indicating that she now has 10 points. If she now wins 2 more points, she will score 1 hole (or 2 in case of a lurch or bredouille) by moving her peg one hole further and replacing her token back at the start between the talons. In this example, Michelle announces what has just been scored: "1 (or 2) holes and none left over" or "1 hole, even", but if instead of scoring 2 points she had scored 4 she would have marked her hole(s) and moved her token to the tip of point 1 by announcing "1 (or 2) holes and 2 points over". The theoretical maximum is 82 points.
+The choice of the 10-point and 12-point positions is justified by the need to leave enough room on the board to throw the dice without hitting the tokens.
+
+
+==== Bredouille ====
+When a player starts from the talon and scores 12 points without the opponent scoring any, it is a 'lurch' and that player advances two holes. The lurch token – jeton de bredouille or simply bredouille – is a special token (identical to the other two) used to show when a lurch (double holes) is in effect (tantamount to a flag in computer science).
+A player who scores points while the opponent remains on zero, is said to be 'on lurch' (en bredouille) and a player reaching twelve points before the opponent scores any "wins the lurch" (gagne bredouille).
+When one player scores 12 points while the other player's token is still on the talon, there is no need for the bredouille as it is obvious that the points have been scored without the other player getting off the mark. If, however, the first player does not reach 12 points, the second player may, in turn, be able to make a run of 12 and thus score two holes. In this case the first player's token will not be at the start, so to note that the second player is now 'on lurch', a second token, the 'bredouille' , is placed alongside the first.
+If, subsequently, the first player were to score points before second player reaches 12, the lurch is no longer possible and the bredouille is returned to its starting point between the two talons. The second player has lost the opportunity for a lurch (débredouille). As the two players now each have only one token, whoever wins can only advance his peg one hole.
+
+
+==== Holding, going and games ====
+A player winning a partie (i.e. reaching 12 points and scoring a hole) on his dice roll (and only then), has the choice between continuing the current game or starting a new one:
+
+Holding, remaining (tenir, rester): the player scores the remaining points and resets the opponent's to zero by replacing the opponent's token and, if deployed, the bredouille, by the talon rail. The game continues with alternating turns and the opponent scores points acquired on the last move of the partie just ended. The decision may be announced with "I'm holding" (je tiens) or "I'm remaining" (je reste);
+Going, returning (s'en aller, renvoyer): the player places the three tokens by the talon rail, thus giving up his remaining points, and returning all men to the talon, the opponent doing likewise. The opponent cannot score any points gained on that go. The decision may be announced with "I'm going" (je m'en vais) or "I'm returning" (je renvoie). By going, the player acquires the privilege of the rolling first for the next move.
+Any declaration or action to remain or go must be acted upon and is not revocable.
+The period of play between two placements of the men on the talons is called a game (relevé) or a holding (tenue):
+
+The first game runs from the start of the entire match to the first pickup (renvoi), which is when the player chooses to "go" and start a new game;
+The following ones go from one pickup to the next;
+The last game runs from the last pickup to the end of the match;
+There is another type of pickup which is not related to a player's decision but to the bearing off of the men.
+Should a player reach twelve points on the dice roll of his opponent, he holds automatically.
+
+
+==== Rare jans ====
+Jans are point scoring feats. 'Rare' jans (jans rares) can only be achieved at the very start of a game (relevé). The actual score depends on whether the last dice throw resulted in singles or doubles. There are five rare jans:
+
+Jan de trois coups or jan de six tables
+Feat: awarded when the first three dice rolls allow the player to place one man on each of the six points after the talon.
+Score: 4 points.
+Note: it cannot be achieved if doubles are rolled even once during this time.
+Move: to score the player does not actually have to move the last two men to line them up with the first four. This jan can thus be scored 'by force' (par puissance).
+Jan de deux tables
+Feat: awarded if, having only moved two men out of the talon, the dice roll allows one man to be moved to the player's rest corner and the other to the opponent's empty rest corner.
+Score: 4 points if achieved by singles or 6 points by doubles.
+Move: The rules on the occupation of resting corners prohibit actually making this move, so it is scored only 'by force' (never 'by effect').
+Contre-jan de deux tables
+Feat: same as jan de deux tables but the opponent occupies his rest corner.
+Score: opponent scores 4 points (singles) or 6 points (doubles).
+Move: same as jan de deux tables.
+Jan de mézéas
+Feat: awarded when, having released only two men from the talon which occupy his resting corner while that of the opponent is empty, the player rolls one or two aces.
+Score: 4 points (singles) or 6 points (doubles).
+Move: same as jan de deux tables.
+Contre-jan de mézéas
+Feat: same as jan de mézéas but the opponent is already in his corner of rest.
+Score: the opponent earns 4 points (singles) or 6 points (doubles).
+Move: same as jan de deux tables.
+
+
+==== Filling jans ====
+The board is made up of four quadrants each of six points. A filling jan [jan de remplissage] or simply a fill [plein] is made when a player has at least two men on each of the six points in any one of the following three quadrants:
+
+Petit Jan: in the quadrant containing the player's talon
+Grand Jan: in the quadrant with the player's rest corner
+Jan de Retour: in the quadrant with the opponent's talon
+The remaining quadrant cannot be filled because a player may not occupy the opponent's rest corner. Filling a quadrant is also referred to as 'making' it (or 'making a fill'). A player must fill a quadrant if able; failure to do so incurs 'school' and 'foul' penalties.
+Having rolled singles, when a player only has one blot to cover to fill the quadrant, there may be three different ways of doing so: with only one man, with either of two men from two different points, or with one man played "all for one" using the sum of the two dice. Having rolled doubles, it is only possible to fill in one or two ways: with one man using one die or with one man using both dice. A player able to fill a quadrant in more than one way has a free choice of which to execute. 
+Should a quadrant have two half-points left to cover, and the dice then dictate that the player is constrained to execute a move of two men, which fills both empty spaces, it is only possible to score the fill in one way. (In other words: "move γ followed by move δ" and "move δ followed by move γ" reducing to the same final board state consequentially score as "one way".) This is explained by the rule that the last of the two men played actually performs the fill.
+For a filled jan, for each way it may be filled, a player scores 4 points if by singles and 6 points if by doubles.
+Once a player has filled a quadrant, the player must preserve it (conserver son plein) if at all possible during the turns that follow, under pain of school and foul penalties. When a player can no longer preserve a full quadrant, the player 'breaks it' (rompre son plein), but this may only be done if there is no other option.
+If there is no choice but to preserve the quadrant, the player scores 4 points if by singles and 6 points if by doubles.
+As always, points must be scored before touching the men or the school penalty is incurred.
+A filled quadrant consists of twelve men, called numerary men [dames numéraires]. The three men over and above this total, that are consequentially free to move about the board, are known as supernumerary men [dames surnuméraires]. Much strategy consists in managing one's supernumerary men so as to delay as much as possible having to break one's completed fill (or, in other words, preserving it—thus scoring points for preservation every turn for as many turns as possible).
+
+
+==== Hitting opponent's men ====
+When one of a player's dice would enable a move onto a point occupied by the opponent with just one man, that man is said to be hit (battu). A man is hit directly if the distance to the opposing man equals the number of pips on one die, or indirectly if the distance equals the sum of the pips on both dice.
+In trictrac, a hit man remains in place and the one that hit cannot join it because the movement rules don't allow it. Hitting an opponent's man is therefore always done 'by force' (i.e., virtually). There are two types of hits:
+
+it is a true hit (battue à vrai) if the man is
+hit directly, or
+hit indirectly and the intermediate point is not occupied by more than one opposing man;
+it is a false hit (battue à faux) if it is indirectly hit and the intermediate point is occupied by two or more opposing men.
+A man can suffer a true hit in up to three ways (façons) or manners (manières) by singles, once or twice directly and once indirectly, and in either one or two ways by doubles, once directly and once indirectly. (Mathematically, the man can be hit by α, by β, and by α+β, except if α=β, whereupon it can be hit by α and 2α.) It can never be falsely hit except in one way (by α+β, or, iff α=β, by 2α).
+For each way the opponent's man can be hit, the player earns the relevant points (see below). A man hit truly cannot be hit falsely and vice versa, but a true hit and false hit may occur on the same roll of the dice.
+A true hit earns the player:
+
+by singles in the outer table (i.e., in either grand jan), 2 points;
+by doubles in the outer table (i.e., in either grand jan) 4 points;
+by singles in the home table (i.e. in either petit jan), 4 points;
+by doubles in the home table (i.e. in either petit jan), 6 points.
+A false hit earns the opponent the same points as given in the table above. The points gained by the player who rolled the dice are scored before any false hits are scored by the opponent, so that if the player who made the true hit wins a partie and "goes", thus ending the current game, his opponent can no longer score the points for false hits.
+From a tactical point of view, the occupation of the 10-point early in a game may prove hazardous, reducing the chances of making a grand jan and being able to hit the opponent's men. Its situation close to the aftergame, giving more possibilities to 'truly hit' the opponent's men in the petit jan quadrant, often makes it the preferred point for beginners notwithstanding the risks involved, which has led the players to christen it the "schoolboy's point". Circumstances, in particular when the opponent is the only one to have taken his rest corner, can make the occupation of the 10-point favourable.
+
+
+==== Hitting opponent's corner ====
+While a player may not occupy the opponent's rest corner, it is possible to 'hit the corner' (battre le coin). To do so, the player's own rest corner must be taken and the opponent's rest corner must be empty.
+Subject to these preconditions if, on a dice roll a player can 'virtually' move two men to the opponent's rest corner, the corner is hit. All the men able to move directly into the opponent's rest corner are eligible to participate in the hitting, except those occupying the player's rest corner. For the latter, only the builders (extra men) can contribute.
+Hitting the opponent's corner earns the player 4 points for singles and 6 points for doubles. These points are gained by force; the opponent's corner can never actually be occupied. The opponent's corner is never falsely hit, so if both corners are occupied, neither player is able to hit the opponent's.
+
+
+==== Bonus and powerless jans ====
+The bonus jan (jan de récompense) and powerless jan (jan qui ne peut) are umbrella categories consisting of events already mentioned. While the use of these terms is somewhat rare in practice, the categories are nonetheless valid and discussed in the literature.
+A bonus jan is earned either by:
+
+Truly hitting the opponent's man; or by
+Hitting the corner.
+A powerless jan is conceded (i.e. one's opponent earns points) either by:
+
+Falsely hitting the opponent's man; or by
+Being helpless or impotent (impuissant) to play the pips on one or both dice.
+In the latter case, if the player is unable to move one or two men, his opponent scores 2 points per "impotent die/man" (dé impuissant or dame impuissante), whether the roll yielded singles or doubles.
+If a player concedes points to his opponent for one or more impotent dice, but at the same time preserves his grand jan, the player still scores for keeping the grand jan. This is called 'preservation by impotence' (conserver par impuissance). The governing rule calls for playing both dice and, if only one can be played, playing the higher must always be observed, even at the cost of breaking up a filled quadrant.
+
+
+==== Bearing off ====
+A player who has moved all men to the last quadrant, may 'bear off' i.e. take them off the board. However, the rules of filling and preservation must be respected concerning the jan de retour.
+Two methods of bearing off coexist:
+
+The 'slow', 'provincial', or 'French' method (as in bräde)
+The 'quick', 'Parisian', or 'English' method (as in backgammon)
+Historically, the quick method prevailed. It follows these rules:
+
+The end rail next to the talons is considered as a point.
+A man landing on the rail is borne off.
+A die roll greater than that necessary to move the furthest man to the rail is said to be 'overshooting' (excédant) and allows this man to be borne off.
+If it is not possible to bear a man off, the player has to make normal board moves.
+Being the first player to bear off fifteen men scores 4 points for singles or 6 points for doubles.
+If on the last move there is only one man left to bear off and the amount of one die is sufficient, it does not affect the scoring and the second die is ignored. Once the points have been scored, the two players replace the men on the opposite talons. They therefore change the colour of their men with each pickup. If no hole is immediately won, the points acquired are retained by both players. The privilege of starting the next pickup (relevé) goes to the one who bore his men off first.
+The provincial method consists of playing all that is playable on the board and allowing only the men furthest from the talon to be borne off, dice permitting. Exceptionally, a player who has filled a jan de retour may preserve it by bearing off his supernumerary men [dames surnuméraires], but only if they can be moved exactly onto the end rail. The player can 'preserve by privilege' (conserver par privilège) in this way up to three times.
+
+
+==== Obsolete jans ====
+Three ways to score points were in practice abandoned in the first half of the 17th century:
+
+Meeting jan (jan de rencontre)
+Feat: On the very first ply of each match, if the second player to move obtains the same result of the dice as the first to move and the lead was determined by simultaneous higher roll, a meeting jan takes place. (This jan is unique in that the opportunity to score it arises only once per match, under specific conditions, at a specific time only, as well as in that if it is not scored at that time, it is permanently missed.)
+Score: 4 points (singles) or 6 points (doubles).
+Notes: Lalanne suggests that this jan be retained in current practice. He justifies it by an appeal to fairness: the jan de rencontre, he claims, is ordered to restoring the odds between the player who had obtained the lead by chance and his opponent. He notes that this concern does not apply to subsequent relevés, because on those occasions, the lead is not due to chance but to play. The reason, according to Lalanne, that the meeting jan is not to be scored if lead is determined by the later "cup and dice" method is that, in exchange for the lead, it automatically handicaps the player who wins it by eliminating the 1-in-6 chance that he rolls doubles as well as having the advantage of the lead. Simultaneous prior roll, the opening generally practiced today, does not come with an automatic handicap; meeting jan exists, therefore, for compensatory purposes only.
+Pile of misfortune (pile de malheur) or pile of misery (pile de misère)
+Feat: If a player stacks 15 men on his or her resting corner owing to an opponent blocking the aftergame, this gives rise to a pile of misfortune.
+Score: Establishing a pile of misfortune scores 4 points (singles) and 6 points (doubles). Much like a fill (plein), preserving one scores likewise every turn.
+Notes: Lalanne suggests that this jan also be retained in current practice. Lalanne and Levy conjecture that the purpose of this jan was to pressure the opponent into opening the way; Lalanne also notes that, in practice, this jan is extremely rare and has an effectively negligible effect on strategy.
+Margot la fendue ("Split-Tailed Margot")
+Feat: When a player's roll (virtually) places his man on the only empty point between two blots of the opponent (that is, blot-space-blot), a Margot la fendue takes place.
+Score: 2 points (singles) or 4 points (doubles) in favour of the opponent.
+Notes: The aim of this jan is to punish the player for a near miss. The name of this jan showcases the game's sense of humour: Margot was at one time considered a prototypical name for a prostitute, and fente is colloquial French for the labia majora, leading to an analogy being drawn between the blots and the female vulva. Lalanne suggests that this jan was abandoned for reasons of modesty, although he counsels that it should remain purely unofficial due to the significant effect it has on the strategy of the game.
+The former two are noted and generally considered to be valid in modern play; the term 'obsolete' is an atavism (i.e., a throwback to former times, when they were indeed considered obsolete).
+
+
+=== Scoring summary table ===
+The following summary table is based on Lalanne:
+
+(n/a = not applicable)
+
+
+=== Aftergame ===
+The aftergame (jeu de retour) begins when one of the players moves at least one of his men to the opponent's side. The movement of the men is restricted by the rules of proceeding to the aftergame (passer au retour):
+
+A player may not move any man onto the aftergame as long as the opponent has the chance of making a petit jan;
+When the opponent can no longer make a petit jan but is still able to make a grand jan, men may not be placed in the third quadrant, but any free points may be used to move men to the last quadrant;
+When the opponent can no longer achieve a petit jan or a grand jan, the player may place his men on any free point of the aftergame with the exception of the rest corner which can only be used, if empty, as an intermediate point.
+Tactically, the aftergame plays out differently from the foregame. The objectives consist of:
+
+Preserving the ''grand jan'' for as long as possible while making scoring hits;
+Spoiling the opponent’s game by slowing down his passage on the return run and by scoring for helpless men;
+Making and preserving the ''jan de retour'' for as long as possible;
+Bearing off all the men first.
+It is always possible to interrupt the aftergame by going after winning a hole on a dice roll. The men on the aftergame can hit opposing men and vice versa.
+
+
+=== Enfilade ===
+An enfilade is a significant run of successful holes in succession in a single game, typically about five to six holes in a row. It is the most sought after achievement in the game. It is the source of the French expression 'to be enfiladed' (être enfilé or se faire enfiler). It is most often realised when a player has made a grand jan while having three extra men far enough back to preserve it as long as possible and to score false hits, and at the same time the opponent can no longer make his own grand jan leaving gaps for the opposing extra men. To avoid being enfiladed, it is important to plan for it and sacrifice several holes to get the opponent to "go", rather than losing the match [tour] by enfilade.
+
+
+=== Infringements ===
+Gaming infringements are of two types:
+
+"Fouls" i.e. incorrect moves of the men;
+"Schools" i.e. incorrect point scoring.
+Fouls and schools are always handled by the opponent of the offender, each player refereeing the other.
+
+
+==== Fouls ====
+When a player makes an illegal move, it is a "foul" (fausse case). Generally speaking, a player is never allowed to retract a move. Picking up the men always signifies that you are 'going' after winning a partie. A player cannot commit a foul by hitting his opponent's men.
+Fouls occur when:
+
+a man has been moved by a number of points that do not match the value of one of the dice;
+a man has been moved to a point beyond the one where it should have been moved for the sum of the two dice;
+the rest corner was taken by force when it could have been taken by effect;
+a quadrant was not filled when it could have been;
+a filled quadrant was not preserved when it could have been;
+the rules of passage on the return run were not respected in that a man was played into a quadrant that the opponent could still fill;
+a player has placed a single man in either of the rest corners.
+Due to the touch-move rule (dame touchée, dame jouée), it is not always necessary for a man to have actually been moved for a foul to occur; deductive reasoning is sufficient to incur a consequential foul (that is, if a piece touched has only illegal destinations, the foul attaches once the piece is touched, not once a move is attempted).
+The touch-move rule prohibits the player from changing the situation once the man has been let go of. All fouls must be corrected by the opponent in accordance with the rules of movement. The opponent is only master of those men that contributed to the wrong move.
+The treatment of the foul depends on the situation:
+
+A man has been moved a number of points that do not match the value of one of the dice:
+If a man is placed on a point that does not correspond to any of the moves allowed by the dice, the opponent may leave the man where it is, or move it to where it should have gone;
+If two men were wrongly played together, the opponent can leave them where they are or rectify the position of one or both men, by moving them by the minimum amount allowable by the values of the dice. The opponent can also return the two men to their initial position and have only one played for the sum of the two dice.
+A man has been placed on a point beyond where it should have been for the sum of the two dice:
+If it is the first man and the second has not yet been touched, the two dice are considered played and the opponent can prohibit the movement of a second man leaving the first as it is or by correcting its position for the sum of the two dice;
+If two men have been played, one legally, the opponent may leave the other as it is or rectify the incorrectly played one based on the value of the second die.
+A player took the rest corner by power when it could have been taken by effect:
+The opponent can return a man to its original place and have the other moved for the sum of the two dice, subject to the rules around the return run;
+If that is not possible, the opponent must return the two men to their original places and let the offender move as desired. However, the player is not allowed to take the rest corner on this go unless no other solution is possible.
+If a player has not filled a quadrant when able, his opponent has the choice of leaving things as they are or forcing the player to fill it. The foul is counted the instant a man is touched and the quadrant can no longer be filled. In addition, the offender is 'sent to school'.
+If a player did not preserve quadrant when able, the opponent can leave things as they are or let the offender replay as desired without breaking the quadrant. The foul is counted the instant the breaking man is touched. In addition, the offending player is sent to school.
+The rules of the aftergame have not been respected:
+If a player has moved a man that has progressed to the aftergame into a quadrant (petit jan or grand jan) that the opponent could still fill, the latter must if possible make the offender replay correctly
+If, however, the offender realises his mistake before the opponent rolls the dice, it may be corrected without penalty;
+If neither player has seen the foul in the third quadrant and the opponent only realises it after having thrown the dice, the offender may be forced to play the offending man on the next turn into the last quadrant. But once this next move is over, or the grand jan is no longer possible, the opponent can no longer enforce this;
+If neither player has seen the foul in the fourth quadrant, the opponent having rolled his dice, it is no longer possible to take action;
+If a player has touched a man that ends up in his empty rest corner or that of the opponent, the latter may force the player to move this man to the return run if that is possible or else let the player rethrow and replay as desired.
+If a player has placed a single man in either empty rest corner, the opponent cannot leave it as it is and must have it replayed legally. If this is not possible the opponent simply puts it back in its original place and lets the player move another  man.
+The strict rules governing fouls are due to the fact that points scored by the dice roll affect the opponent as well as the player who rolled.
+
+
+==== Schools ====
+In trictrac a school (école) is any error in scoring points on one's own turn. The player at fault "loses" points (in fact, his opponent gains) corresponding to the difference between those actually scored and those that should have been scored. The opponent "schools him" without being required to give the reason. There are four basic cases:
+
+Underscoring (l'école par moins) occurs when a player scores fewer points than earned. The school is claimed as soon as the player at fault touches one of his men or, on a jan which cannot, when the player has thrown the dice. The opponent sends the offending player to school and scores the point difference.
+Overscoring (l'école par trop) occurs when a player scores more points than earned. The school is claimed as soon as the offending player has placed his man beyond the point it should have been moved to. The opponent sends the offender to school and scores the excess points.
+A filling error (l'école liée au remplissage) occurs when a player does not fill a quadrant when able. The school is claimed as soon as the offending player touches one of his positioned men in such a way that the quadrant cannot be filled on that go. The offender has also made a foul and if the opponent forces the offender to fill, this does not affect the school penalty.
+A preserving error (l'école liée à la conservation d'un plein) occurs when a player does not preserve a full quadrant when able. The school is claimed as soon as the offender touches a man that breaks up the quadrant. The opponent claims the points scored by the offending player and scores the points for preservation instead of the player. The offender has also made a foul and if the opponent forces the offender to keep his quadrant full, this does not affect the school penalty.
+For greater clarity in the game, it is best to wait before scoring the school until the offending player has either touched one of his men or rolled the dice, as the case may be.
+Any school can be contested by the player 'being schooled' according to a procedure which may include two phases:
+
+False school (fausse école): when a player is in error in sending his opponent to school, the opponent goes to school instead. This is called a false school. The opponent then sends to the school the one who made the false school claim by deducting the points improperly scored, replacing his own token in its original place, and then adding the points for the false school.
+Escalated school (l'augmentation d'école): if, following a declaration of "false school", the first player proves that there was indeed a valid school, that player scores an escalated school, by restoring the tokens to the state of the first school and doubling the school points won. The player against whom the escalation is applied may request grounds, and if challenged, the escalating player must divulge them. If the escalation is unfounded, the rule of false schools is applied one last time.
+Schools should always benefit the one who did not commit them without being able to abuse them. With this in mind, three rules are applicable when dealing with schools:
+
+There is no "school of schools" (école d'école): players are never compelled to score a school, but may ignore it completely.
+It is acceptable to correct the opponent's mistake without scoring school points.
+School points must be scored in their entirety, a player who has been sent to school can force his opponent to do so if the opponent has made a mistake as well.
+
+
+=== Game structure ===
+
+It is here that trictrac splits into the vicar's game (jeu de curé), trictrac à écrire, and trictrac combiné; the basic rules (as described above) are the same, but the structure laid on top is different in terms of scoring as well as in terms of gaming equipment (see above). (The terms vicar's game and à écrire are used by analogy with piquet, the former being to 100 points in that game.)
+The balance of probabilities is that the vicar's game represents trictrac in its original codified form: many of the early authorities (Charpentier, Jollivet, and Soumille) discuss no other variation, and it is often what is meant by the term "trictrac" simpliciter.
+Trictrac à écrire was first fully described in an anonymous pamphlet published by Hungarian János Tamás [Edler von] Trattner, printer and bookseller to the Habsburg monarchy, in Vienna in 1774; this pamphlet was later republished in numerous anthologies as the definitive rules of that game (i.e. trictrac à écrire). Fallavel also makes oblique mention of trictrac à écrire in his 1776 treatise. (Note: Trattner, who lived from 1717 to 1798 and was born in Bad Tatzmannsdorf, must not be confused with his identically named godson, petrózai Trattner János Tamás, who lived from 1789 to 1824 and was born in Budapest. It is certain that the trictrac pamphlet was published by the elder.) 
+Trictrac combiné represents an attempt at compromise between twelve-hole trictrac and trictrac à écrire; save for a few minor particulars, it consists of the vicar's game run on endless loop coterminously with a trictrac à écrire match. Because, in effect, two games are being run on the same board, additional equipment is needed to play: notably, four differently-coloured pegs per player and five neckties in total.
+
+
+==== Vicar's game ====
+The twelve-hole or vicar's game breaks down into elements or events:
+
+The round (tour) or match (partie entière) is made up of one or more games totalling 12 holes (the peg has to be moved forward by twelve holes to win a match);
+A game (relevé or reprise) = one or more parties. It starts when all men are returned to the talon because:
+a player "goes" having won a partie; or
+a player bears off all his men;
+A partie (partie) is when a player scores one or more holes;
+A hole (trou or partie simple) is obtained by scoring twelve points. (Likewise, scoring two holes is a partie double.)
+
+
+===== Banner or necktie =====
+
+The 'pavilion' (pavillon) or 'banner' (étendard) is a small flag that plays the same role as the bredouille but for a whole match. At the very beginning of the match, the flag is placed between the two players' pegs on the talon bar.
+When a player reaches the twelfth hole without the other having scored a single hole, this is called "winning a match-level lurch" (gagne le tour bredouille) or "winning a grand lurch" (gagner en grande bredouille). If the second player wins a hole before the first reaches the twelfth hole, the first is no longer able to win a grand lurch. However, the second player can now do so. To indicate this, the second player replaces his or her peg with the flag and continues to use it instead of the peg. If the second player reaches 12 holes before the first scores a hole again, the second player wins a grand lurch. But if the first prevents the 12-hole run by scoring a hole, the flag is removed and laid next to the board to indicate that neither player can win a grand lurch in that match.
+Instead of a banner, a necktie (cravate) may be used; in this case, the necktie is simply placed around the original peg and travels with it for as long as the grand lurch is in effect. A manufactured necktie comes in the form of a plain washer; in its absence, a pierced scrap of paper or drilled coin can be substituted.
+
+
+==== Winnings ====
+The game is usually played for money and winning a match is valued at a multiple of the stake agreed between the players. The multiplier depends on the scoring scheme chosen:
+The oldest:
+
+winning a normal game is worth a single stake.
+winning a grand lurch pays double;
+The second:
+
+winning a normal game if the opponent has crossed the bridge (passé le pont) pays a single stake.
+winning a normal game if the opponent has not crossed the bridge is worth 1½ times the stake;
+winning a grand lurch pays double;
+The last one, described in the 18th century as being played in Austria, spreading to France by the latest in the 19th century:
+
+winning a normal game if the opponent has reached the sixth hole is worth a single stake;
+winning a normal game if the opponent has not reached the sixth hole pays double;
+winning a grand lurch while in possession of the flag pays treble;
+winning a grand lurch without having obtained the flag pays quadruple.
+This method, known as trictrac with honours (avec les honneurs) is more attractive because it gives the trailing player a chance to reduce the opponent's winnings up to the end. Nowadays, the stake is 1 point and a player's winnings are counted as a number of points depending on the method chosen.
+
+
+==== Trictrac à écrire ====
+
+[…]

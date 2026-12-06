@@ -1,0 +1,67 @@
+Omega Chess is a commercial chess variant designed and released in 1992 by Daniel MacDonald. The game is played on a 10×10 board with four extra squares, each added diagonally adjacent to the corner squares. The game is laid out like standard chess with the addition of a champion in each corner of the 10×10 board and a wizard in each new added corner square.
+Part of the reason for adding the new pieces was to equalize the number of jumping pieces with sliding pieces. The wizard was created specially to be a color-bound piece, an analog to the bishop. Because of the symmetry and four additional corners, Omega Chess creates new tactical possibilities, including the possibility of forcing checkmate with two knights.
+Omega Chess has garnered endorsements by grandmasters Michael Rohde and Alex Sherzer.
+
+
+== Differences from standard chess ==
+
+
+=== New pieces ===
+
+ Champions: are, like knights, classed as leapers. A champion can jump two squares orthogonally or diagonally or slide one square orthogonally. White's kingside champion can start the game by Ch2 or Cj2. In the position shown at the right, the black champion's movement is indicated by an X, and it cannot capture the white knight. The champion is represented as WAD in Betza notation, combining the moves of the wazir, alfil, and dabbaba.
+ Wizards: are also classed as leapers, but, like a bishop, is a color-bound piece that can jump (1,3) or (3,1) squares in any direction or slide one square diagonally. White's king wizard can start the game by Wj2. In the position shown at the right, the black wizard's movement is indicated by a black dot, and it can capture the white knight. The wizard is represented as FC or FL in Betza notation, combining the moves of the ferz and camel.
+
+
+=== Pawns ===
+
+
+=== Castling ===
+The normal rules of castling apply, and it is done exactly as in chess, with the king moving two squares to either side: to h0 for White or h9 for Black when castling kingside; to d0 or d9 when castling queenside (see diagram).
+
+
+== Example games ==
+As seen in the diagrams, the ranks are numbered 0–9, and the corner squares behind a0, j0, j9 and a9 are notated w1, w2, w3 and w4 respectively. These squares are part of the board, and all pieces (except rooks and pawns) can enter them. (See the puzzle by Benjamin Good.)
+
+
+=== GM Alex Sherzer vs. GM Judit Polgár ===
+
+1. f4 d5 2. Nd2 Ng7 3. Wa2 Cc7 4. Ng2 f7 5. Wj2 Wa7 6. e4 de4 7. Ne4 Bb4+ 8. Be1 Nd7 9. c3 Be7 10. Wi5 0-0 11. d4 Cc6 12. Bd3 b5 13. b4 Wd6 14. Cc2 Wj7 15. Ch2 Wi4 16. Nh4 Wh5 17. Wd1 We3+ 18. Kg0 c7 19. i4 Wg4 20. Be2 Wd5 21. Rc0 Bb7 22. Nc5 Nxc5 23. bxc5 Qd8 24. Qh3 Wxh4 25. Bxh4 Bxh4 26. Wxh4 Ch7 27. Wg2 Ce4 28. Cxe4 Wxe4 29. Qj3 j7 30. i5 i6 31. Wg7 hxg7 32. Ri3 Ki8 33. Qj4 Rh9 34. Rj3 Ci7 35. Re0 Qf6 36. Bc0 e6 37. Bb1 Wf5 38. Wf5 ef5 39. Re8 Rh8 40. Rje3 g6 41. Qi3 Qg7 42. j4 (diagram) b4! (Black seizes the initiative) 43. R8e5 bxc3 44. Rxc3 Bxh1+ 45. Kxh1 Rxb1 46. Ra3 Ch7 47. Rxa8 Ch5 48. Ra9 Qh7 49. Ree9?? Cj3! 50. Qxj3 Qxh2+ 0–1
+
+
+=== Scholar's mate ===
+1. f4 f5 2. Bc4 Bc5 3. Qj5 Ng7?? (defending the pawn on f5) 4. Qxg8#
+
+
+=== Fool's mate ===
+1. Wa2 Ng7 2. Wb5 Ni6?? 3. We6#
+
+
+== Endgames ==
+The four corner squares in Omega Chess offer many endgame possibilities and peculiarities. For example, unlike in standard chess, a lone queen (without the king's assistance) can force mate. Two rooks find it easy to mate provided the enemy king is not in a wizard or champion starting square. However, a king and rook cannot force mate, as the rook alone cannot force the king to the edge without driving it into a corner where it is unassailable. Other material combinations leading to relatively straightforward forced wins include two bishops, two knights (also unlike standard chess; see two knights endgame), two champions, and champion and knight. The endgame with bishop and wizard (provided that they are on opposite colors) can also be won, though the technique is somewhat more complex. Other material combinations require that the king be kept out of the wrong-colored corner and thus a more precise technique; these include bishop and champion, wizard and champion, and bishop and knight.
+
+
+== Omega Chess Advanced ==
+
+In 2008, the authors of Omega Chess developed an extension to the game called Omega Chess Advanced.
+
+A special move was introduced called Guarding. This move is equal to castling but it is executed by queen and rook. For Guarding to be legal, both the queen and rook must never have made any previous moves, and there may not be any pieces between them. Attacks are irrelevant. Notation is "S-S" or "S-S-S" for queenside or kingside.
+ A new piece is introduced called the fool. Each player starts with exactly one.
+The fool has no starting position on the board. Instead, it can be "introduced" in the first 20 moves of the game, when its player's piece makes its first move, or makes a capture, by placing the fool at that piece's vacated location. When castling or guarding, the fool can be placed on either of the two available squares.
+Notation is "F". "*F" after a move indicates its "appearance", except when castling or guarding, where "F" replaces the relevant end-symbol (looking from White's side).
+The fool threatens, moves and captures like the piece that the opponent last used. For example, if White moves a queen, then Black's fool is effectively a queen.
+If the fool emulates a pawn, then only a single 1st move is allowed, and no promotion.
+If a king, it cannot be checked, and cannot castle.
+If a queen, it cannot be guarded.
+If a fool, it copies the opponent's fool.
+A pawn can be promoted to a fool.
+A fool immediately copies a pawn's promotion (unless that is a fool, then it acts as a pawn).
+A fool can jump from a wizard square to another empty wizard square.
+"Check threat": after making one's move, an opponent's fool becomes the same piece for one move; if the fool would thus give immediate check, the move would have been illegal, thereby preventing the piece moving ("neutralizing" it) unless it moves to block the check or take the fool.
+Reciprocal threat: Any piece moving to a position that attacks the opponent's fool is thus immediately threatened by the fool, and so could be taken; a "discovered" attack on the fool may prevent this ("indirect capture"), by moving a different type of piece out of the way instead.
+If there are extra opponent's fools from promotions, much care is needed.
+The following two rules are optional parts of Omega Chess Advanced:
+The fool may immobilize an opponent's piece on an orthogonally adjacent square, thus preventing it from moving. In the figure to the right, the white fool has immobilized the black queen, and the black fool has immobilized the white rook. An immobilized piece can move again if the fool moves away or is captured. In addition, an immobilized piece can move if it is also orthogonally adjacent to a friendly fool.
+A new piece can replace the ordinary knight, called the templar knight. The templar knight moves like an ordinary knight, but it may choose to make a non-capturing (2,3)-leap rather than the usual (1,2)-leap. In the adjacent diagram, the white templar knight may move or capture to any of the squares marked with an X, or move to any of the squares marked with a white dot if they are unoccupied. The Templar Knight is represented as NmZ or NmJ in Betza Notation.
+
+
+== Puzzle by Benjamin Good ==

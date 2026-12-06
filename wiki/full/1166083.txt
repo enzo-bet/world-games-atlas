@@ -1,0 +1,70 @@
+The Pocket Cube (also known as the 2×2×2 Rubik's Cube, Mini Cube or simply just 2x2 Rubik's Cube for short.) is a 2×2×2 combination puzzle invented in 1970 by American puzzle designer Larry D. Nichols. The cube consists of 8 external pieces, which are all corners.
+
+
+== History ==
+
+In February 1970, Larry D. Nichols invented a 2×2×2 "Puzzle with Pieces Rotatable in Groups" and filed a Canadian patent application for it. Nichols's cube was held together with magnets. Nichols was granted U.S. patent 3,655,201 on April 11, 1972, two years before Rubik invented the 3×3×3 cube.
+Nichols assigned his patent to his employer Moleculon Research Corp., which sued Ideal in 1982. In 1984, Ideal lost the patent infringement suit and appealed. In 1986, the appeals court affirmed the judgment that Rubik's 2×2×2 Pocket Cube infringed Nichols's patent, but overturned the judgment on Rubik's 3×3×3 Cube.
+
+
+== Notation ==
+Notation is based on Singmaster notation. Since turning a layer is functionally equivalent to turning the opposite layer in the opposite direction followed by a cube rotation, only three letters are necessary to represent every possible turn:
+
+R represents a clockwise turn of the right face of the cube
+U represents a clockwise turn of the top face of the cube
+F represents a clockwise turn of the front face of the cube
+R' represents an anti-clockwise turn of the right face of the cube
+U' represents an anti-clockwise turn of the top face of the cube
+F' represents an anti-clockwise turn of the front face of the cube
+R2 represents a 180-degree turn of the right face of the cube
+U2 represents a 180-degree turn of the top face of the cube
+F2 represents a 180-degree turn of the front face of the cube
+
+
+== Methods ==
+A pocket cube can be solved with the same methods as a 3×3×3 Rubik's Cube, simply by treating it as a 3×3×3 with solved (invisible) centers and edges. More advanced methods combine multiple steps and require more algorithms. These algorithms designed for solving a 2×2×2 cube are often significantly shorter and faster than the algorithms one would use for solving a 3×3×3 cube.
+The Ortega method, also called the Varasano method, is an intermediate method. First a face is built (but the pieces may be permuted incorrectly), then the last layer is oriented (OLL) and lastly both layers are permuted (PBL). The Ortega method requires a total of 12 algorithms.
+The CLL method first builds a layer (with correct permutation) and then solves the second layer in one step by using one of 42 algorithms. A more advanced version of CLL is the TCLL Method also known as Twisty CLL. One layer is built with correct permutation similarly to normal CLL, however one corner piece can be incorrectly oriented. The rest of the cube is solved, and the incorrect corner orientated in one step. There are 83 cases for TCLL.
+One of the more advanced methods is the EG method. It starts by building a face like in the Ortega method, but then solves the rest of the puzzle in one step. It requires knowing 128 algorithms, 42 of which are the CLL algorithms.
+Top-level speedcubers may also 1-look the puzzle,
+ 
+which involves inspecting the entire cube and planning out the entire solution in the 15 seconds of inspection allotted to the solver before the solve, with the best solvers being able to plan more than one solution, considering movecount and ergonomics of each.
+
+
+== Group Theory ==
+The group theory of the 3×3×3 cube can be transferred to the 2×2×2 cube. The elements of the group are typically the moves of that can be executed on the cube (both individual rotations of layers and composite moves from several rotations) and the group operator is a concatenation of the moves.
+To analyse the group of the 2×2×2 cube, the cube configuration has to be determined. This can be represented as a 2-tuple, which is made up of the following parameters:
+
+Position of the corner pieces as a bijective function (permutation)
+Orientation of the corner pieces as vector x
+Two moves M1and M2 from the set AMof all moves are considered equal if they produce the same configuration with the same initial configuration of the cube. With the 2×2×2 cube, it must also be considered that there is no fixed orientation or top side of the cube, because the 2×2×2 cube has no fixed center pieces. Therefore, the equivalence relation ∼ is introduced with M1∼M2:=M1 and M2 result in the same cube configuration (with optional rotation of the cube). This relation is reflexive, as two identical moves transform the cube into the same final configuration with the same initial configuration. In addition, the relation is symmetrical and transitive, as it is similar to the mathematical relation of equality.
+With this equivalence relation, equivalence classes can be formed that are defined with [M]:={M′∈AM|M′∼M}⊆AM on the set of all moves AM. Accordingly, each equivalence class [M] contains all moves of the set AM that are equivalent to the move with the equivalence relation. [M] is a subset of AM. All equivalent elements of an equivalence class [M] are the representatives of its equivalence class.
+The quotient set AM/∼ can be formed using these equivalence classes. It contains the equivalence classes of all cube moves without containing the same moves twice. The elements of AM/∼ are all equivalence classes with regard to the equivalence relation ∼. The following therefore applies: AM/∼:={[M]|M∈AM}. This quotient set is the set of the group of the cube.
+The 2×2×2 Rubik's Cube, has eight permutation objects (corner pieces), three possible orientations of the eight corner pieces and 24 possible rotations of the cube, as there is no unique top side.
+Any permutation of the eight corners is possible (8! positions), and seven of them can be independently rotated with three possible orientations (37 positions). There is nothing identifying the orientation of the cube in space, reducing the positions by a factor of 24. This is because all 24 possible positions and orientations of the first corner are equivalent due to the lack of fixed centers (similar to what happens in circular permutations). This factor does not appear when calculating the permutations of N×N×N cubes where N is odd, since those puzzles have fixed centers which identify the cube's spatial orientation. The number of possible positions of the cube is
+
+8!×3724=7!×36=3,674,160. This is the order of the group as well.
+The largest order of an element in this group is 45. For example, one such element of order 45 is 
+
+(UR2L′).
+Any cube configuration can be solved in up to 14 turns (when making only quarter turns) or in up to 11 turns (when making half turns in addition to quarter turns).
+The number a of positions that require n any (half or quarter) turns and number q of positions that require n quarter turns only are:
+
+The two-generator subgroup (the number of positions generated just by rotations of two adjacent faces) is of order 29,160.
+
+Code that generates these results can be found here.
+
+
+=== Number of Unique States ===
+Here is a table of the number of unique states at each depth under different degrees of symmetry reduction, with one corner fixed. In 6-fold symmetry, the location of the fixed corner is preserved and allows mirrors. In 24-fold symmetry, all reorientations of the cube are allowed, but not mirrors. In 48-fold symmetry, all reorientations of the cube are allowed, including mirrors.
+
+
+== World records ==
+The world record for single solve is 0.39 seconds, set by Ziyu Ye (叶梓渝) of China at Hefei Open 2025 on October 25, 2025.
+The world record for average of 5 solves (excluding fastest and slowest) is 0.86 seconds, set two times by Sujan Feist of the United States and also tied with Teodor Zajder from Poland at Kids America Christmas Clash OH 2025 with times of 0.86, 1.02, (0.56), (1.42), and 0.70 seconds; at Cubing the Coast MS 2026 with times of 0.85, (2.97), 0.81, 0.91, and (0.66) seconds; and at Polish Championship 2026 with times of 0.81, (0.77), (1.08), 0.89, and 0.89 seconds.
+
+
+=== Top 10 solvers by single solve ===
+
+
+=== Top 10 solvers by Olympic average of 5 solves ===

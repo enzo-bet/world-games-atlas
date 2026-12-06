@@ -1,0 +1,18 @@
+Sangaku or san gaku (Japanese: 算額, lit. 'calculation tablet') are Japanese geometrical problems or theorems on wooden tablets which were placed as offerings at Shinto shrines or Buddhist temples during the Edo period by members of all social classes.
+
+
+== History ==
+
+The sangaku were painted in color on wooden tablets (ema) and hung in the precincts of Buddhist temples and Shinto shrines as offerings to the kami and buddhas, as challenges to the congregants, or as displays of the solutions to questions. Many of these tablets were lost during the period of modernization that followed the Edo period, but around nine hundred are known to remain.
+Fujita Kagen (1765–1821), a Japanese mathematician of prominence, published the first collection of sangaku problems, his Shimpeki Sampo (Mathematical problems Suspended from the Temple) in 1790, and in 1806 a sequel, the Zoku Shimpeki Sampo.
+During this period Japan applied strict regulations  to commerce and foreign relations for western countries so the tablets were created using Japanese mathematics, developed in parallel to western mathematics. For example, the connection between an integral and its derivative (the fundamental theorem of calculus) was unknown, so sangaku problems on areas and volumes were solved by expansions in infinite series and term-by-term calculation.
+
+
+== Select examples ==
+
+A typical problem, which is presented on an 1824 tablet in Gunma Prefecture, covers the relationship of three touching circles with a common tangent, a special case of Descartes' theorem. Given the size of the two outer large circles, what is the size of the small circle between them? The answer is:
+1rmiddle=1rleft+1rright.
+(See also Ford circle.)
+
+Soddy's hexlet, thought previously to have been first discovered in the west in 1937, had been discovered on a sangaku dating from 1822.
+One sangaku problem from Sawa Masayoshi and other from Jihei Morikawa were solved only recently.

@@ -1,0 +1,127 @@
+Godot (  GOD-oh,   gə-DOH, or  GOH-dot) is an open-source game engine released under the MIT License. It was initially developed in Buenos Aires by Argentine software developers Juan Linietsky and Ariel Manzur for several companies in Latin America prior to its public release in 2014. The development environment runs on many platforms, and can export to several more. It is designed to create both 2D and 3D games targeting PC, mobile, web, consoles, and virtual, augmented, and mixed reality platforms, and can also be used to develop non-game software.
+
+
+== Features ==
+Godot allows video game developers to create both 3D and 2D games using multiple programming languages, such as C++, C#, and GDScript. With the support of GDExtensions, developers can integrate external libraries into their projects or create bindings to their programming language of choice. It makes use of a hierarchy of nodes to facilitate the development experience. Classes can be derived from a node type to create more specialized node types that inherit behavior. Nodes are organized inside of "scenes", which are reusable, instantiable, inheritable, and nestable groups of nodes. Nodes are connected by signals, which can transmit data objects. All game resources, including scripts and graphical assets, are saved as part of the computer's file system (rather than in a database). This storage solution is intended to facilitate collaboration between game development teams using software version control systems.
+The engine enables developers to create both 2D and 3D games across desktop, mobile, browser, and console platforms without licensing fees. The engine has received updates such as a path-tracing renderer for 3D graphics, improving its capabilities for realistic rendering. It has cross-platform deployment, and virtual reality integration.
+
+
+=== Supported platforms ===
+The engine supports deployment to multiple platforms and allows specification of texture compression and resolution settings for each platform. The website provides binaries only for the editor platforms, and exporting projects to other platforms is done within the Godot editor.
+The Godot editor, used for creating Godot games, supports the following platforms:
+
+Desktop platforms Linux, macOS, Windows distributed on the Godot website, on Steam, on Epic, and on Itch.
+Web platform HTML5, WebAssembly with the web editor.
+Android phones and tablets (available as of Godot 3.6+ and 4.3+).
+Some Android-based virtual reality platforms, with an official release for recent Meta Quest headsets and alpha builds for PICO 4 devices.
+A port of the Godot editor called Xogot runs on iPadOS.
+The created games can be exported to run on the following platforms:
+
+Desktop platforms Linux, macOS, Windows
+Mobile platforms Android, iOS
+Web platform HTML5, WebAssembly (C# not available for the web yet)
+Virtual reality and augmented reality platforms, including HTC Vive, Valve Index, Oculus Rift, Oculus Go, Oculus/Meta Quest, all Windows Mixed Reality headsets, Apple ARKit.
+The Godot engine can be run on consoles, although popular consoles are not officially supported since proprietary console SDKs are not compatible with the engine's open-source license. Games can be ported to consoles through third-party companies, including W4 Games, a commercial company founded by Godot coders. For CPU architectures, Godot officially supports x86 on all desktop platforms (both 32-bit and 64-bit where available) and has official ARM support on macOS, Linux, mobile platforms, and standalone Meta platforms (both 32-bit and 64-bit where available). 
+Godot also supports a mobile XR port for Meta Quest devices running Horizon OS, allowing developers to create immersive applications directly on the headset without the use of a traditional computer.
+
+
+=== Scripting ===
+
+Godot supports a variety of programming languages for making games, including the integrated language GDScript, C++ and C#. Additionally, the engine includes GDNative (GDExtension as of Godot 4.x), a facility for creating bindings with other languages. Officially-supported GDNative/GDExtension languages include C and C++. Community-supported languages include Rust, Nim, Swift, and JavaScript. Visual coding was originally supported by the built-in language VisualScript, designed to be a visual equivalent to GDScript. VisualScript was removed from the core engine in Godot 4.0. Godot games running in the browser can interface with the browser's JavaScript code.
+The Godot editor includes a text editor with auto indentation, syntax highlighting and code completion and folding. It also features a debugger with the ability to set breakpoints and program stepping.
+
+
+==== GDScript ====
+
+Godot has its own built-in scripting language, GDScript, a high-level, gradually typed programming language which is syntactically similar to and slightly faster than Python. Godot's developers have stated that many alternative third-party scripting languages such as Python, Lua, and Squirrel were tested before deciding that a custom language would allow for superior editor integration. GDScript is optimized for Godot's scene-based architecture and can specify strict typing of variables, and allows for inferred typing, type casting, and duck typing. When static typing is used, Godot's C++ back-end can apply optimizations that result in notably increased performance; statically typed GDScript has been observed to run more than 40% faster in release builds.
+GDScript is a continuously evolving scripting language, and changes and additions to it have been implemented for each major new release of Godot. For instance, lambda functions and typed arrays were added in 4.0, typed dictionaries were added in 4.4, and abstract classes were added in 4.5.
+A simple "Hello world" program can be written in GDScript like so:
+
+Variables can store a value or expression of any data type unless defined through type hints, signified with a colon.
+
+Constants hold data values that do not change. Their data type is always inferred by the engine, but can also be explicitly stated.
+
+Enumerators can be used to represent multiple constant integer values. The first value is zero, and every value after that is one more than the previous, though values can also be manually defined.
+
+Signals can be used to react to events or changes, which functions can then subscribe to. Signals can also take optional arguments.
+
+Coroutines can be created with the "await" keyword.
+
+An example of a more complex program that generates the Fibonacci sequence:
+
+
+=== Rendering ===
+Godot 4.x's graphics engine allows the developer and user to select between three rendering engines; Forward+, Mobile and Compatibility. Forward+ and Mobile use a custom system called RenderingDevice to abstract the current rendering API. It supports Vulkan for rendering on most platforms, with DirectX 12 supported on Windows and Metal supported on MacOS and iOS. Forward+ is the most feature-heavy and device-intensive rendering method, generally recommended for PC and more powerful mobile devices. Mobile rendering has comparatively less overhead than Forward+, but is missing some rendering capabilities and scales poorly with larger, more detailed scenes, and as such is generally recommended for mobile devices. Compatibility rendering, contrarily, uses OpenGL for rendering. ANGLE can also be used as a replacement for OpenGL on Windows and MacOS. It is fundamentally different from either Forward+ or Mobile, missing many rendering features of Forward+ and Mobile, and handles lighting and shadow mapping differently from how the other methods do, resulting in a renderer with very different output compared to the comparatively small difference between Forward+ and Mobile. Compatibility is generally recommended for lower-end 2D games or very simplistic 3D games as a result. 
+The engine supports normal mapping, specularity, dynamic shadows using shadow maps, baked and dynamic global illumination, and full-screen post-processing effects like bloom, depth of field, high-dynamic-range rendering, and gamma correction. A simplified shader language, similar to GLSL, is also incorporated. Shaders can be used for materials and post-processing. Alternatively, they can be created by manipulating nodes in a visual editor.
+Godot also includes a separate 2D graphics engine that can operate independently of the 3D engine, but both can also work at the same time on the same display, so as to make complex mixes between 2D and 3D. The 2D engine supports features such as lights, shadows, shaders, tile sets, parallax scrolling, polygons, animations, physics, and particles. It is also possible to mix 2D and 3D using a "viewport node".
+To support the UI and 2D Vector graphics assets support, Godot has integrated a 3rd party library, ThorVG.
+
+
+=== Other features ===
+Godot contains an animation system with a GUI for skeletal animation, blending, animation trees, morphing, and real-time cutscenes. Godot has its own in-house physics engine, and as of Godot 4.x allows third parties to integrate their own physics via GDExtension. In Godot 3.x, the Bullet physics engine is included and used by default. With Godot 4.4, the Jolt Physics engine was added, though not used as the default engine until the release of Godot 4.6.
+The engine has been used in educational settings and by independent developers due to its free licensing and cross-platform support.
+
+
+== History ==
+
+
+=== Closed source era (2001–2014) ===
+Juan 'reduz' Linietsky and Ariel 'punto' Manzur co-founded Codenix in 1999, a game development consulting company. As early as 2001, they began work on an engine then code-named "Larvotor" which was licensed to third-party companies in Argentina. Over the course of the following ten years, the engine was renamed to "Legacy", "NG3D", "Larvita" and finally to "Godot". The name "Godot" was chosen in reference to Samuel Beckett's play Waiting for Godot, as it represents the wish of continually adding new features to the engine, which would get it closer and closer to (though never reaching) an unfinished project. Linietsky and Manzur later joined OKAM and the company worked with a number of studios in the closed-source era including Square Enix. However, Linietsky indicated that their work was hampered by political and economic instability in Argentina at the time.
+
+
+=== Free and open source era (2014–present) ===
+By 2014 Linietsky was planning on moving away from Argentina, and he released the source code for Godot to the public on GitHub under the MIT License. Godot joined the Software Freedom Conservancy (SFC) on 4 November 2015. On 22 June 2016, Godot received a $20,000 Mozilla Open Source Support (MOSS) "Mission Partners" award to be used to add WebSockets, WebAssembly and WebGL 2.0 support.
+The 3.0 update for Godot involved addressing a long list of desired features requiring a major refactor of the engine that had been commercially impossible while in the closed-source era. With Miguel de Icaza's support, Godot received a $24,000 donation from Microsoft in 2017 to implement C# as a scripting language in Godot. A Patreon was launched, which enabled Linietsky and Verschelde to work on the project full time. The 3.0 version launched in 2018. The 3.1 update added an OpenGL ES 2.0 renderer aimed at mobile hardware, as mobile support for ES 3.0 by manufacturers was then limited.
+In 2019 two teams were formed, with Linietsky's team focusing on the Vulkan branch (later released as 4.0) and Verschelde's team covering further updates to the 3.x branch. Linietsky indicated that part of the issue was that the 3.x branch was built with older architectural principles in mind, such as single-core processors. Thus, the intention was to redevelop the core architecture for 4.0 and account for modern principles. In 2020, Godot received a $250,000 Epic Games award to improve graphics rendering and the engine's built-in game development language, GDScript. The 4.0 branch released in alpha form in early 2022, and was polished over the course of the year. That August, Linietsky and several other members of the Godot team established W4 Games to offer commercial services based on the engine, including console ports that cannot be included in its open-source codebase. In November, Godot announced plans to transition from the SFC to its own newly-formed Godot Foundation.
+The full release of the 4.0 update with Vulkan support occurred in 2023, as well as the arrival of the Godot engine on the Epic Games Store. The version on Epic is identical to others in terms of both content and licensing, with the storefront simply used as a means of distribution and for updating. However, the .NET/C# support version of the engine is not available on Epic Games Store, nor Itch and Steam as well. In September, Unity Technologies announced major changes to licensing for the Unity engine including the addition of "runtime fees" that would charge users on installation of Unity games. As a result, some developers switched from Unity to Godot, and Re-Logic donated $100,000 to Godot, and further announced that it would be donating $1,000 a month going forward, in the interest of supporting an open-source alternative to Unity. Two years later, Emilio Coppola of the Godot Foundation stated that the amount of contributions "doubled" as a result of the shift.
+In 2025, the Godot Foundation released an initial beta of the Godot Asset Store, intended as a replacement to the extant asset library. In June 2026, it replaced the asset library as part of version 4.7.
+
+
+== Reception ==
+In April 2026, Marcus Chen of Tech Insider compared Godot and Unity in various aspects. In terms of raw performance, Chen opined that Godot was more suited for video games with 2D graphics—as Unity's 2D rendering implementation was simulated in 3D—or simple 3D graphics, such as low poly, while Unity handled projects having a high graphical fidelity with better performance due to its Universal Render Pipeline. Chen noted that Godot's GDScript was similar to pseudocode and more accessible than Unity's main programming language C#, which Godot also supported in addition to C++ and Python. He also highlighted the free and open source nature of Godot also contrasted Unity's pay model, making the former relevant for developers with limited or zero budgets. Conversely, video game console support and third-party tool support were noted as advantageous for Unity. Additionally, due to its longer presence on the market, Unity was reported by Chen to feature more available assets in its asset store and a larger job market.
+An in-depth performance comparison between Unity and Godot was made in May 2026 by Studio Interrupt founder Thomas Grové, who created the same project across the two engines. Grové concluded that Unity had a higher rendering performance, while Godot saw significant advantages in project loading and compiling speeds as well as having a file size of 164 megabytes, compared to Unity's 20 gigabytes.
+
+
+== Version history ==
+Godot reached version 1.0 on 15 December 2014, marking the first stable release and the addition of lightmapping, navmesh support, and more shaders. Version 1.1 was released on 21 May 2015, adding improved auto-completion in the code editor, a visual shader editor, a new API to the operating system for managing screens and windows, improved 2D physics and a rewritten 2D engine, better Blender Collada support, and a new dark theme.
+Godot 2.0 was released on 23 February 2016, adding better scene instancing and inheritance, a new file system browser, multiple scene editing, and an enhanced debugger. This was followed by version 2.1 in August 2016, which introduced an asset database, profiler, and plugin API.
+
+Godot 3
+Version 3.0 was released on 29 January 2018, adding a new PBR renderer implemented in OpenGL ES 3.0, virtual reality compatibility, and C# support (via Mono) thanks to a $24,000 donation from Microsoft. Version 3.0 also added the Bullet physics engine in addition to the engine's built-in 3D physics back end and was the first version of Godot to be included in Debian.
+Godot 3.1 was released on 13 March 2019, with the most notable features being the addition of statically typed § GDScript, a script class system for GDScript, and an OpenGL ES 2.0 renderer. Godot 3.2 was released on 29 January 2020, with the most notable features being massive documentation improvements, greatly improved C# support, and support for glTF 2.0 files.
+The lead developer, Juan Linietsky, spent most of his time working on a separate Vulkan branch that would later be merged into master for 4.0, so work on 3.2 was mostly done by other contributors.
+Godot 3.3 was released on 21 April 2021, with features such as ARM support on macOS, Android App Bundles support, MP3 support, Autodesk FBX support, WebXR support, and a web editor.
+Godot 3.4 was released on 6 November 2021 after six months of development, implementing missing features or bug fixes that are critical for publishing 2D and 3D games with Godot 3 and making existing features more optimized and reliable.
+Godot 3.5 was released on 5 August 2022 after nine months of development. Just like Godot 3.4, it was focused on implementing missing features or bug fixes important for 2D and 3D video games made with Godot 3. Features include physics interpolation in 3D, asynchronous shader compilation, and more.
+Godot 3.x was placed on a much slower schedule upon the initial distribution of the 4.0 beta, and as such Godot 3.6 was released on 9 September 2024 after two years of development. The new release added 2D physics interpolation and hierarchical culling, and 3D mesh merging, level of detail, tighter shadow culling, ORM materials, and more.
+
+Godot 4
+Godot 4 was released on 1 March 2023. It is a major update that overhauls the rendering system, adds support for Vulkan graphics API, improves GDScript performance and usability, enhances physics and animation systems, and introduces many other features and bug fixes. The development of Godot 4 started in 2019 with a rewrite of the renderer to use Vulkan by Linietsky. In 2020, several contributors joined the development team and worked on various aspects of Godot 4, such as GDScript improvements, physics engine overhaul, animation system rewrite, editor usability enhancements and more.
+The first alpha version of Godot 4 was released for testing by early adopters in January 2022. It included new features such as SDF-based global illumination, GPU-based particles, and dynamic soft shadows. In September 2022, Godot 4 reached beta stage. It also added support for WebXR, C# support for Android and iOS, and new audio features. On 1 March 2023, Godot 4 was officially released as a stable version after several beta builds and bug fixes.
+This was followed by Godot 4.1 later in 2023, which added experimental scene multithreading, editor enhancements, and C# improvements. Godot 4.2 was released at 30 November 2023, implementing a rework of the animation tool and particle system, improvements to the import pipeline, and added support for FSR 2.2.
+Godot 4.3 was released on 15 August 2024, and added GPU synchronization via acyclic graphs, render pipeline compositor effects, and improved 3D animation retargeting.
+Godot 4.4 was released on 5 March 2025, and introduced integration with the Jolt physics engine. This was followed by Godot 4.5 in September 2025, and introduced several features such as stencil buffer support and a rework of the TileMapLayer Collision System that merges placed cell shapes into bigger collision shapes whenever possible. Version 4.6 was released in January 2026, adding the ability to be built as a standalone library and a new default theme. In June 2026, version 4.7 was released, including high dynamic range support, area lights, and drawable textures.
+
+
+=== Release history ===
+
+
+== Usage ==
+Many games by OKAM Studio have been made using Godot, including Dog Mendonça & Pizza Boy, which uses the Escoria adventure game extension. Additionally, it has been used in West Virginia's high school curriculum, due to its ease of use for non-programmers and already-existing learning materials. Battlefield 6 uses Godot for its user-generated content creation platform, "Battlefield Portal".
+
+
+=== Notable video games made with Godot ===
+
+The engine has been used in commercial projects, including Sega's development of Sonic Colors Ultimate.
+
+
+== Key people ==
+
+
+=== Juan Linietsky ===
+Juan Linietsky (born 1976) is an Argentine software developer and game engine designer, best known as the co-creator and long-time lead developer of Godot. Linietsky was born in 1976 in Buenos Aires, Argentina. He developed an interest in programming and video games from an early age.
+In 2007, Linietsky co-founded the Godot Engine project together with Manzur, aiming to provide a free and open-source alternative to proprietary game engines. He has served as the lead developer since the project's inception, managing the engine's architecture and development roadmap.
+
+
+=== Ariel Manzur ===
+Ariel Manzur is an Argentine software developer, best known as the co‑founder of Godot. Manzur was born in Buenos Aires. From a young age he developed an interest in computing and video game technology, eventually focusing on tools that could be shared and extended by other programmers and designers.

@@ -1,0 +1,100 @@
+Janggi (Korean: 장기, also romanized as changgi or jangki), sometimes called Korean chess, is a strategy board game popular on the Korean Peninsula. The game was derived from xiangqi (Chinese chess), and is very similar to it, including the starting position of some of the pieces, and the 9×10 gameboard, but without the xiangqi "river" dividing the board horizontally in the middle.
+Janggi is played on a board nine lines wide by ten lines long. The game is sometimes fast paced due to the jumping cannons and the long-range elephants, but professional games most often last over 150 moves and so are typically slower than those of Western chess.
+In 2009, the first world janggi tournament was held in Harbin, Heilongjiang, China.
+
+
+== Rules ==
+
+
+=== Board ===
+The board is composed of 90 intersections of 9 vertical files and 10 horizontal rows. The board has nearly the same layout as that used in xiangqi, except the janggi board has no "river" in the central row. The pieces consist of disks marked with identifying characters and are placed on the line intersections (as in the Chinese games xiangqi and Go). Janggi pieces are traditionally octagonal in shape, and differ in size according to their rank. The sides are Blue (or sometimes Green), which moves first, versus Red. Each side has a palace (궁 gung; also called 궁성 gungseong, 'imperial palace' to avoid confusion with the general) that is three lines by three lines (nine positions) in the centre of their side of the board against the back edge. The palace contains four diagonal lines extending outwards from the centre, forming an "X" shape.
+
+The spacing between vertical lines is slightly wider than the spacing between horizontal lines. Therefore, the space created by the vertical and horizontal lines takes the shape of a slightly wide rectangle.
+
+
+=== Pieces ===
+The pieces are labelled with hanja. The characters on the red pieces are all written in regular script while the blue pieces are all written in cursive script.
+
+
+==== General ====
+
+The pieces that are equivalent to the kings in Western chess are actually referred to as generals (將軍 janggun) in Korean. They are labelled with the character 漢 for Han on the red side, and 楚 for Cho on the blue side, representing the two sides of the Chu–Han Contention in 3rd-century BC China. In North Korea, the Chu–Han setup is not used; the red general there is called jang (將, 'general') and the blue general is called gwan (官, 'minister').  Both kings can also be referred to generally as gung (宮, 'palace').
+Janggi differs from its Chinese counterpart in that the janggi general starts the game from the central intersection of the palace, rather than from the centre intersection of the back edge. The general may move one step per turn along marked board lines to any of the nine points within the palace. There are four diagonal lines in the palace connecting the centre position to the corners. When the general is under attack and cannot escape, the game is lost. The general cannot leave the palace under any circumstances. If the generals come to face each other across the board, and the player to move does not move away, this is bikjang (빅장, a draw). This rule is different from that of xiangqi where it is illegal for the generals to face.
+In the diagram below, the blue general can move diagonally (provided that these points are not attacked by enemy pieces), but the red general cannot, since there are no diagonal markings at that point.
+
+
+==== Guards ====
+
+The guards are labeled 士 (sa) and represent civilian advisors, such as assistants or mandarins.
+The guards start to the left and right of the general on the first rank. They move the same as the general, one step per turn along marked lines in the palace. The guards are one of the weakest pieces because they may not leave the palace; they serve to protect the general.
+
+
+==== Horses ====
+
+The horse is labelled 馬 (ma) and represents cavalry. The horse moves one step orthogonally (i.e. up, down, left or right) then one step diagonally outward. Unlike the chess knight, it cannot 'jump': if there is a piece on its first step (the red circles in the diagram), it is restricted from moving in that direction. This piece moves the same as the horse in xiangqi. Either horse can be transposed with an adjacent elephant in the initial setup.
+
+
+==== Elephants ====
+
+The elephants are labelled 象 (sang) and represent war elephants, which were never used in Korea, although they were employed in Southern Han China. They begin the game to the left and right of the guards. They move one point orthogonally followed by two points diagonally away from their starting point, ending on the opposite corner of a 2×3 rectangle. Like the horse, the elephant is blocked from moving by any intervening pieces on the second or third squares (the red circles in the diagram). We can see at the lower left of the diagram how the elephant's movement is blocked by the red soldier, while the red soldiers in the lower right do not block the elephant's movements.
+Unlike xiangqi, which confines elephants to their own side of the board behind a "river", in janggi there is no river and elephants are not limited to one side of the board. The janggi elephant can therefore be used more offensively than the xiangqi elephant. Either elephant can be transposed with an adjacent horse in the initial setup.
+
+
+==== Chariots ====
+
+The chariots are labelled 車 (cha). Like the rook in Western chess, the chariot moves and captures in a straight line either horizontally or vertically, and can move any number of squares. Additionally, the chariot may move along the diagonal lines inside either palace, but only in a straight line. The two chariots begin the game in the corners. 
+
+
+==== Cannons ====
+
+The cannons are labelled 包 (po). Each player has two cannons. The cannons are placed on the third rank, behind the soldiers, on the second file in from the edge. The cannon moves and captures by 'jumping' another piece horizontally or vertically. The jump can be performed over any distance provided that there is exactly one piece anywhere between the original position and the target. To capture a piece, there must be exactly one piece (red or blue) between the cannon and the piece to be captured. The cannon then moves to that point and captures the piece. They may also move or capture diagonally along the diagonal lines in either palace, provided there is an intervening piece in the centre (i.e. from one corner to another). However, cannons cannot jump over or capture other cannons.  In the diagram below, the blue cannon can jump to the blue circles but not to the red ones; it can also capture the red horse, but it cannot capture (nor be captured by) the red cannon in the other palace. The right red cannon cannot capture the blue chariot either, as to do so would require it to jump over the blue cannon. Unlike xiangqi, janggi requires cannons to jump to move, as well as capture. This means in the starting position, there are no valid moves available for the cannon, and later in the game, when there are few pieces on the board, the cannons can often not move at all.
+
+
+==== Soldiers ====
+
+The ordinary soldiers are labelled 兵 (byeong, soldier) for Red and 卒 (jol, 'footsoldier') for Blue. Each side has five soldiers, initially placed on alternating points, one row back from the edge of where the river would be in xiangqi. Unlike pawns in Western chess, they move and capture one point either straight forward or sideways (unlike xiangqi, where soldiers must cross the "river" to be able to move sideways.) There is no promotion; once they reach the end of the board they may only move or capture sideways. Soldiers may also move or capture one point diagonally forward along the diagonal lines of the enemy palace.
+The diagram below illustrates soldier's moves in janggi: the blue soldier may capture the red guard in front of him. Note also that soldiers cannot move backwards; the blue jol must march up the board, and the red byeong down.
+
+
+=== Setting up ===
+In tournaments, the older player, or higher ranked player, conceals a soldier from each side in their hands. The opponent selects a hand to determine their color. After that, Han (red) places his/her pieces first, followed by Cho (blue). (The reason both sides are not placed simultaneously is because the positions of horse and elephant can be transposed, giving some strategical advantage to Cho.)
+There are four or five possible setups. They are named after the positioning of the elephants.
+
+Traditionally, there is the fifth, Central Chariot Setup, which puts the elephants in the corners, the chariots next to the guards, and the horses between the elephants and chariots; it is no longer permitted in modern tournament rules in South Korea, but may be still found in casual games or in North Korea.
+
+After the pieces are set up, Cho (blue) moves first.
+
+
+=== Ending the game ===
+The game is won by checkmating the opposing general. This is called oetong (외통, a Korean term for a dead-end street).
+In janggi, a player may pass his/her turn (한수쉼 hansuswim, 'one-move pause'). Unless the general is in check (janggun), there is no restriction on when or how many times one can pass during the game. "Stalemate" does not result in the end of a game in janggi; if a player has no legal move, he or she must declare hansuswim and allow the other player to move again. The game is drawn if both players pass. 
+A player may decide to make a move such that their general faces the opponent's general unobstructed (a condition called bikjang, 빅장). In this situation, the opponent can either declare a draw, or make a move that breaks the condition. In many cases, the bikjang rule can be used to force the opponent to call a draw on a losing game, by forcing them to sacrifice a valuable piece to break the bikjang position. It may not apply in some games, and usually the players will consent on the validity of the rule before the game begins.
+Check is announced by declaring janggun (將軍), meaning 'general'. Getting out of janggun is called meonggun, and one may declare meonggun while escaping from janggun. But it is not necessary to say janggun out loud.
+The board below illustrates a oetong (checkmate) and a janggun (check). The red general is attacked by the blue chariot, and if he moves right he will still be under attack by the chariot; he cannot move upwards because that point is attacked by the blue soldier, and he cannot move down because that point is attacked by the blue elephant. So it is oetong and Blue wins.
+At the other end, the blue general is under attack by the red cannon, which threatens to jump over the intervening blue guard and capture him. Blue can achieve meonggun (escape the janggun) by:
+
+Moving his guard one square down, to the point circled in blue; if there is no piece between the general and the red cannon, then the cannon cannot attack the general — in janggi, the cannon has to 'jump' in order to move or capture;
+Capturing the cannon with the blue horse;
+Moving the blue horse to the intervening point circled in blue — if there are two pieces between the blue general and the red cannon, then the cannon cannot capture the general either. (It could instead jump over the blue horse and capture the blue guard, though.)
+Moving the general down diagonally down and to the left, to the point not under attack (circled in blue).
+The points to the right of the general are all under attack by the red chariot;
+The point above the general is attacked by the red soldier;
+If the general moves down, he will be under attack by the red elephant.
+
+
+=== Miscellaneous rules ===
+In South Korean tournaments, according to rules set by the Korean Janggi Association, there is no draw in any form, including draw by perpetual check or repetition of position. If a position repeats three times, a referee is called to determine who is at fault. Usually the referee orders the player who is losing to make a different move, so the player who is winning can press for an advantage. Sometimes it is not technically clear who is to blame, and different referees may differ as to which player must deviate, or whether repetition is mutually forced. This rule is applied because a winner and a loser must be decided during the game. If both players have less than 30 piece points, however, a draw is allowed by both repetition and perpetual check.
+In tournaments where draws are not allowed, draws are resolved by adding up the points of their pieces that are still on the board.
+
+Because the player with the blue pieces (Cho) starts, he or she has an advantage. To compensate for this, Red receives 1.5 points (called deom 덤, 'bonus'), the half-point being to avoid ties. So when the game starts, Blue has 72 points and Red has 73.5 points. If neither side can force a win, the player with more points is the winner.
+
+
+== In South Korean culture ==
+
+In South Korea one will often see older men crowding around a single janggi board while two men play for small amounts of money.  These games are played year round, especially in city parks in Seoul.  Janggi is occasionally played as a gambling game, and it is currently less popular in South Korea than the strategy game baduk, known in the West as go.
+The Korea Janggi Association is responsible for promoting janggi in South Korea.
+
+
+== Westernized variant ==
+
+Similar to European xiangqi, the same is possible for janggi, with a board of 9×10 squares. The chariots are represented by rooks, the guards by queens and the generals by kings.

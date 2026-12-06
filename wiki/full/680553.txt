@@ -1,0 +1,151 @@
+Pendragon, or King Arthur Pendragon, is a Tabletop role-playing game (RPG) in which players take the role of knights performing chivalric deeds in the tradition of Arthurian legend. It was originally written by Greg Stafford and published by Chaosium, then was acquired by Green Knight Publishing, who in turn passed on the rights to White Wolf Publishing in 2004. White Wolf sold the game to Stewart Wieck in 2009. Wieck formed Nocturnal Media, who updated and reissued the 5th edition originally published by White Wolf. In 2018, it returned to Chaosium.
+After it was published in 1985, Pendragon won several industry awards, and reviewers highly recommended it; in following years, it was included in several "Best of" industry lists.
+
+
+== Setting ==
+Like several other RPGs from Chaosium (most notably Call of Cthulhu), Pendragon has a literary basis, in this case the fifteenth-century Arthurian romance, Le Morte d'Arthur. To separate itself from other fantasy RPGs, it tries to hew close to its source material in Arthurian legend. The typical suggested adventures might be a political struggle, a military clash, or a holy quest for an artifact, rather than  dungeon crawls.
+An important part of the game is the time between adventures, during which player characters manage their estates, get married, age, and have children. In a typical suggested campaign, the characters might have one adventure per year, and the campaign might carry over across generations, with players retiring their character and taking the role of that character's heir.  This is quite different from most role-playing games, where one set of characters is played fairly intensively, and there is typically little consideration made of what happens to their family or descendants.  The influence of this idea can be seen in the Ars Magica RPG, which also encourages stories taking years or decades to unfold.
+The default Pendragon setting is a pastiche of actual fifth- and sixth-century British history, high medieval history (10th to 15th centuries), and Arthurian legend.  The political forces are roughly those actually present in sub-Roman Britain: Roman authority has collapsed, and Britons are fighting Germanic, Irish, and Pictish factions.  However, technology, culture, and society are thoroughly feudal, drawing more from post-Norman conquest Britain of the 11th century and beyond.  Knights bear unique coats of arms, joust in tournaments, follow chivalric customs, and pursue courtly love.  In effect, many trappings of the milieu in which the Arthurian romances were composed are projected backwards.  Many of the campaign events and personalities come from the great mass of Arthurian literature composed from the Middle Ages to the twentieth century.  That said, there is flexibility for a gamemaster to tweak the default setting to whatever is desired: one set firmly in the Dark Ages, one set in a more fantastic vision of Arthurian Britain with magic and miracles comparatively commonplace, and so on.
+
+
+== System ==
+The rules system of Pendragon is most notable for its system of personality traits and passions that both control and represent the character's behavior. Otherwise, it uses fairly traditional game mechanics for normal play, based to some degree on the Basic Role-Playing (BRP) system.  It also has a set of charts and tables for determining what happens to a character's family in between adventures. The characters' ability scores are based on the BRP standard, but skills are resolved using d20, rather than d100.
+
+
+=== Personal Traits ===
+These are thirteen opposing values that represent a character's personality. The Traits are: Chaste / Lustful, Energetic / Lazy, Forgiving / Vengeful, Generous / Selfish, Honest / Deceitful, Just / Arbitrary, Merciful / Cruel, Modest / Proud, Pious / Worldly, Prudent / Reckless, Temperate / Indulgent, Trusting / Suspicious, and Valorous / Cowardly. The values on the left side are Virtues and the values on the right are Vices. The Traits are 1-20 points split between the opposing values (e.g., 10/10, 14/6, 5/15). For every point above 10 on a Virtue, a point must be placed below 10 on another Virtue. Characters start during character creation with a base of 15/5 in Valorous/Cowardly (as the player characters are assumed to be willing to accept perilous tasks by nature of their role), a base of 13/7 in their Religious Virtues (as the player characters are assumed to be aligned with Christianity, however pagan knights are noted to exist with their own set of Religious Virtues listed) and a base score of 10/10 in the remaining values.
+A d20 roll is made to use a Virtue (e.g., Merciful to show mercy towards a captive mortal enemy) or resist a Vice (e.g., Deceitful to deceive a friend). If the roll is at or below the value, it Succeeds and the desired result occurs. If the roll exceeds the value, it is a Failure and the opposite result occurs. If a Virtue or Vice is rated at 20, the opposite is rated at 0; any roll on this trait is automatically successful (e.g., an Energetic character's attempt to persist in a difficult or arduous task) or automatically unsuccessful (e.g., an Indulgent character who must use Temperate to resist gluttony or intoxication). This is congruent with Arthurian legend, in which a hero's weaknesses are his downfall (like Lancelot's lust for Guenevere) or a villain has a moment of nobility (like King Uriens of Gore showing mercy to Prince Arthur rather than striking him down).
+The Chivalric Virtues are: Energetic, Generous, Forgiving, Just, Modest, Temperate, and Valorous. Characters possessing point values in these seven Virtues totaling above 80 are granted a bonus to Chivalry rolls.
+The Chivalric Vices are:  Lazy, Selfish, Vengeful, Arbitrary, Cruel, Proud, and Cowardly. Characters possessing point values in these seven Vices totaling above 80 suffer a penalty to Chivalry rolls.
+The Christian Religious Virtues are: Chaste, Forgiving, Merciful, Modest, and Temperate. Christian Characters possessing one or more of these traits at a value of 16+ gain a Religious bonus.
+The Romantic Virtues are: Forgiving, Generous, Honest, Just, Merciful, and Trusting. Characters possessing point values in these six Virtues totaling above 65 are granted a bonus to Romance rolls.
+Later on, other cultures were added for players who wanted to play a non-Christian character.
+
+The Pagan Religious Virtues are Lustful, Energetic, Generous, Honest, and Proud. This covers British and Welsh pagans.
+The Heathen Religious Virtues are Vengeful, Honest, Arbitrary, Proud, and Worldly. This covers Saracens and Picts.
+The Wotanic Religious Virtues are Generous, Honest, Proud, Worldly, Reckless and Indulgent. This covers Germanic and Scandinavian pagans.
+
+
+=== Passions ===
+Passions are higher values that influence a character's behavior. They are generated by rolling 2d6+6 or 3d6 (creating a base range between 3 and 18) and adding or subtracting various modifiers.
+Passions roll on a d20, just like Traits. If a character fails a Passions roll, he goes into a state of Melancholy (hopeless depression) for violating his core belief. A critical failure or failed attempt to recover from Melancholy can lead to Madness, which forces the character to go into retirement until such time as he can redeem his actions or be forgiven by those he wronged.
+
+Loyalty is a sense of duty to obey a liege, ally, or friend.
+Love is a feeling of affection for another person (a parent, sibling, friend, or lover) or people (allies / followers, friends, or family members) that the character has strong emotional ties to.
+Love (Family), an affection for family members, is common for daughters and firstborn sons.
+Hospitality is the courtesy of providing shelter, lodging, and protection towards a guest.
+Honor is a sense of duty towards following the rules of proper and noble behavior.
+Later editions added new Passions. 
+
+Amor is Romantic love for a person, replacing Love for a lover.
+Hate is the obsessive dislike for a person, nation, or race.
+Station, introduced in the Sixth Edition, is how highly the character values acting in accordance with the customs of their social roles, e.g. how much deference they expect from lower classes.
+A character's Passion is often used to create dissonance and conflict. An example would be a Loyal knight faithfully obeying a cruel order from his unjust liege (or an Honorable knight refusing to do so, no matter the reason or excuse). Another would be an Hospitable host giving protection to a rude and discourteous guest (or an enemy who abuses the custom for insidious ends).
+
+
+=== Magic and Magic-Users ===
+Only the fourth edition of Pendragon included mechanics for magic and magician characters.  All other versions of the game, including the later fifth edition, assumed that the character was a knight or lady and restricted magic to game master-controlled characters.
+
+
+=== Character Generation ===
+The first through fourth editions allowed random character generation of characters from a wide variety of cultures of Great Britain and western Europe, which was expanded by later supplements.  The fifth edition supports only point-based creation of young landholding knights from the default homeland of Salisbury, which was a preferred option in the third and fourth editions as well. The supplement Book of Knights and Ladies, self-published by Greg Stafford in 2008, allows creation of more diverse characters for fifth edition.
+The regions of Logres, Cumbria, and Cambria profiled in the following three supplements were internal to Arthur's realm, and thus used standard character generation.
+
+Savage Mountains (1991) - Cambria (Wales); Welsh characters.
+Perilous Forest (1992) - Cumbria (Northern Britain); describes the lands of Cumbria (Northwest Britain) and Northumberland (Northeast Britain).
+Blood and Lust (1995) - Logres (Southern Britain); loosely describes the lands of Lindsey, East Anglia, Middle Anglia, Mercia, and Wessex and the Saxon Shore of Essex, Sussex and Kent.
+Over its history the game spawned a number of supplements dealing with areas within or beyond Arthurian Britain and creating characters outside the culture of the Celtic Britons:
+
+Pagan Shore (1994) - Ireland; Irish character generation, including Feudal Irish and two types of tribal peoples: the Cruithni (Irish Picts) and Lochlannach (somewhat ahistorical Norse raiders).
+Beyond the Wall: Pictland & The North (1995) - Pictland (Caledonia, roughly modern Scotland); Pictish character generation.
+Land of Giants (1996) - Scandinavia and the Nordic areas of Britain during the era of Beowulf; Northmen character generation.
+Saxons! (1999) - The origins of Anglo-Saxon England (Southeast Britain); Jute (Jutland), Angle (Schleswig-Holstein), Frisian (Friesland), Saxon (Germany) & Frankish (France) character generation.
+
+
+== Publication history ==
+The first edition was a boxed set published by Chaosium in 1985, and was designed and written by Greg Stafford. Chaosium planned a second edition, with minor changes to the rules, but this was never actually released. They released a third edition, with rules revised by Stafford, as a single softbound book in 1990. The fourth edition, published by Chaosium in 1993 and reprinted by Green Knight Publishing in 1999, was also released as a softbound manual: the core rules remained consistent with the third edition, but the book was expanded to include rules for player-character magicians and for advanced character-generation  (the latter had originally appeared separately in the third-edition supplement Knights Adventurous). Green Knight Publishing also released a cut-down version of the fourth edition aimed at beginning players, The Book of Knights.
+Original designer Greg Stafford produced a much-streamlined fifth edition, which was published as a hardcover book by White Wolf in December 2005. The most notable supplement for this edition is The Great Pendragon Campaign, a massive (432-page) hardcover scenario book which details events, adventures and characters from Uther Pendragon's reign in 485 through to the end of the Arthurian era. In Ownership passed from White Wolf to Nocturnal Media. In 2017 Nocturnal Media crowdfunded Paladin: Warriors of Charlemagne!. Using the Pendragon rules system, it is set in medieval Europe with players playing  young Frankish squires or knights in the service of Charlemagne. The Pendragon line returned to Chaosium in 2018.
+In 2020, a Quickstart preview for a sixth edition was published by Chaosium. In June 2023, Chaosium released a sixth edition boxed starter set.
+
+
+== Game supplements and adventures ==
+The Pendragon Campaign (1985)
+The King Arthur Companion (1986)
+Noble's Book (1986)
+The Grey Knight (1987)
+Tournament of Dreams (1987)
+Knights Adventurous (1990)
+Blood & Lust (1991)
+The Boy King (1991)
+Savage Mountains (1991)
+Perilous Forest (1992)
+The Spectre King (1992)
+Pagan Shore (1994)
+Beyond the Wall: Pictland & The North (1995)
+Land of Giants (1996)
+Lordly Domains (1999)
+Tales of Chivalry and Romance (1999)
+Tales of Magic and Miracles (1999)
+Book of Knights (2000)
+Saxons (2000)
+Tales of Mystic Tournaments (2000)
+Tales of the Spectre Kings (2001)
+Great Pendragon Campaign (2006)
+Book of Knights & Ladies (2007)
+Book of the Manor (2007)
+Book of Armies (2009)
+Book of Battle (2009)
+Book of the Entourage (2012)
+Book of Records: Knights (2013)
+Book of the Estate (2013)
+Book of the Warlord (2014)
+Great Pendragon Campaign Uther Period Expansion (2015)
+Book of Records: Battles (2016)
+Book of Feats (2018)
+Book of Sires (2018)
+Book of Uther (2018)
+The Grey Knight (2024)
+
+
+== Reception ==
+In the December 1985 issue of White Dwarf, Graham Staplehurst gave an effusive review, saying despite the very high price (£25.95) Pendragon "looks to be one of the best systemised role-playing games around." Staplehurst liked the fact that the Arthurian background was generally known by players already, and lauded the research done in order to produce a timeline, and British folk beasts. He called the character generation system "adept." Staplehurst gave an overall rating of 9 out of 10, saying, "I would not hesitate to recommend the game to any rolegaming aficionado... were it not for the dreadful price."
+In the March 1986 edition of Dragon (Issue 107), Ken Rolston was effusive in his praise, calling it "in subject, mechanics, and presentation... the best designed, most attractive, and most effective traditional role-playing game I have ever seen. The process of playing the game, from the reading of the Player’s Book through the creation of a character to the playing of a simple introductory scenario, was one of the most satisfactory role-playing experiences of my life." Rolston noted the simplified combat system, saying "Pendragon has attractively simple and streamlined versions of conventional RPG combat mechanics while offering innovative mechanics supporting role-playing and character development. (If you are interested in the wargaming aspect of fantasy role-playing, you may prefer another system with greater detail in combat mechanics and with player-character magic.)" He concluded by recommending it: "In presentation, Pendragon is attractive and pleasurable reading. The Pendragon boxed set is an excellent value, certainly one of the most important RPG releases of 1985, and belongs on every serious fantasy role-playing gamer’s shelf.
+Anthony Fiorito reviewed King Arthur Pendragon for Different Worlds magazine and stated that "Pendragon has turned out to be one of the most enjoyable new role-playing games that I've played in a long time. It was definitely worth the money spent. I recommend this game to everyone who has ever dreamt of being a knight in shining armor or pulling the sword from the stone."
+In the February–March 1987 edition of Space Gamer/Fantasy Gamer (Issue No. 77), Steven List recommended it, saying, "It presents ample opportunity for both desperate combat and imaginative interactive play, with an orientation different from the typical fantasy campaign."
+Stewart Wieck reviewed Pendragon in White Wolf #7 (1987), rating it a 10 out of 10 and stated that "Pendragon is as perfect a game as I have ever played. It is obviously a labor of love. Designer Greg Stafford is obviously well versed in the Arthurian legends."
+The Games Machine reviewed Pendragon and stated that "In Pendragon Greg Stafford and friends have produced a truly outstanding game, treating their theme with all the respect and thoroughness it deserves. Any gaming group with an interest in the Arthurian theme should give this game a try."
+In his 1990 book The Complete Guide to Role-Playing Games, game critic Rick Swan called this game "a masterful design ... that perfectly captures the grandeur and romance of the era." Swan noted that the game "places an extraordinary emphasis on actual role-playing as opposed to resolving violent confrontations." Swan concluded by giving Pendragon his top rating of 4 out of 4, saying, "With brilliant game mechanics, a gorgeous presentation, and remarkable insight, Pendragon is as close to a work of art as a role-playing game can get."
+Stewart Wieck reviewed the 2nd edition of Pendragon in White Wolf #24 (Dec./Jan., 1990), rating it a 5 out of 5 and stated that "Pendragon had my unreserved approval and appreciation. If you play fantasy RPGs, then you MUST play Pendragon. Even if you are not very interested in the Athurian saga, the quality of roleplaying that this game promotes is something that you should expose yourself to."
+Chris Hind reviewed the fourth edition of King Arthur Pendragon in White Wolf #41 (March, 1994), rating it a 4 out of 5 and stated that "the fourth edition of King Arthur Pendragon is an excellent value. For [the price], you get a complete system - playable rules, a detailed and intriguing campaign setting, various character types, an introductory adventure and story ideas."
+Andrew Rilstone reviewed Pendragon 4th Edition for the British games magazine Arcane, and commented, "Every rule and every bit of background meshes together to produce a game in which you can't help but think and act and even feel - like one of King Arthur's knights." Rilstone concluded by giving it an excellent rating of 9 out of 10 overall, saying, "Running a full campaign, and seeing the young squires from the first session growing up to be the veterans in the final battle, has been one of the best experiences in my roleplaying career." Rilstone comments that  
+Later that year, in a reader poll conducted by Arcane to determine the top 50 role-playing games of all time, Pendragon was ranked 12th. Editor Paul Pettengale commented, "Pendragon is a game with a huge amount of charm. It's extremely character orientated, and so players have the opportunity to spend time developing a separate persona, rather than having to deal with too much action. It has intrigue and complicated plots, but these are geared around the characters instead of merely being an excuse for the characters to do something."
+In 1999, Pyramid magazine named Pendragon as one of The Millennium's Most Underrated Games.  Editor Scott Haring said, "Pendragon is one of the few RPGs that has a moral point of view ... And it's a great melding of game system with game world."
+In 2006, Gaming Report called the 5th edition of Pendragon one of the "Best Retreads" in 2006.
+Over twenty years after its publication, Pendragon was chosen for inclusion in the 2007 book Hobby Games: The 100 Best. Shannon Appelcline stated, "King Arthur Pendragon could be lauded as a top RPG solely based upon the innovation it brought to the industry. Its concentration on epic storytelling and its traits mechanic were both notable and original when the game was released in 1985. However, even today, Pendragon remains vital. It provides a picture-perfect model of literary knighthood and, through its well-crafted and well-considered design, effortlessly conjures its theme — so successfully, in fact, that few other publishers in the last 20 years have even tried to bring another Arthurian roleplaying game to market. You just can't improve on perfection."
+In a retrospective review of Pendragon in Black Gate, John ONeill said "Pendragon had lots of interesting ideas. The game mechanics included ways to trigger powerful passions — love, hate, and loyalty — in your player character, which could in turn produce feats of valor, acts of mercy or cowardice, cruelty, and much more."
+In his 2023 book Monsters, Aliens, and Holes in the Ground, RPG historian Stu Horvath warned, "This endeavor, of  course, is not for everyone. If a player has no interest in the legends of Arthur or the romance of knighthood, Pendragon will likely bore them to tears." Horvath concluded, "There is very little daylight between the mechanics of the game and the narratives it encourages, which is why Pendragon is a perfect game, for what it aims to be ... I can think of no other roleplaying game that so deftly marries theme, system and source material."
+
+
+== Awards ==
+At the 1986 Origins Awards, the supplement  The Pendragon Campaign won "Best Roleplaying Supplement of 1985."
+At the 1991 Origins Awards, the third edition of Pendragon won "Best Roleplaying Rules of 1990."
+In 2007, the revised and retitled supplement The Great Pendragon Campaign won the Diana Jones Award for "excellence in gaming."
+
+
+== Pendragon Fiction Line ==
+The Pendragon fiction series was a trade paperback line that offered reprints of "lost" classics of Arthurian fiction, as well as original novels and anthologies. First published by Chaosium, the line was taken over by Green Knight Publishing when they acquired rights to the Pendragon role-playing game in 1998. Scholar Raymond H. Thompson served as consulting editor for the entire series. Green Knight hired James Lowder to direct the line as executive editor in 1999.
+
+Hunter, Jim (1997). Percival and the Presence of God. Green Knight Publishing. ISBN 978-1-928999-14-0. CHA6201.
+Frankland, Edward (1998). Arthur, the Bear of Britain. Green Knight Publishing. ISBN 978-1-928999-15-7. CHA6202.
+To the Chapel Perilous, by Naomi Mitchison. (GKP6203, Green Knight Publishing, 1999); reprint of the 1955 Allen & Unwin edition.
+Kinsmen of the Grail, by Dorothy James Roberts. (GKP6204, Green Knight Publishing, 2000); reprint of the 1963 Little, Brown and Company edition.
+The Life of Sir Aglovale de Galis, by Clemence Housman. (GKP6205, Green Knight Publishing, 2000); reprint of the 1905 Methuen & Co. Ltd. edition.
+The Doom of Camelot, edited by James Lowder. (GKP6206, Green Knight Publishing, 2000); original anthology.
+Exiled From Camelot, by Cherith Baldry. (GKP6207, Green Knight Publishing, 2001); original novel.
+Karr, Phyllis Ann (2001). The Arthurian Companion (2nd ed.). Green Knight Publishing. ISBN 978-0-7394-2163-5. GKP6208. Expanded and corrected edition of Pendragon fiction series CHA6200 The Arthurian Companion (1st ed.).
+The Pagan King, by Edison Marshall. (GKP6209, Green Knight Publishing, 2001); reprint of the 1959 Doubleday & Co. edition.
+The Merriest Knight: The Collected Arthurian Tales of Theodore Goodridge Roberts, edited by Mike Ashley. (GKP6210, Green Knight Publishing, 2001); original collection of Roberts' stories, including previously unpublished material.
+Legends of the Pendragon, edited by James Lowder. (GKP6211, Green Knight Publishing, 2002); original anthology.
+The Follies of Sir Harald, by Phyllis Ann Karr. (GKP6212, Green Knight Publishing, 2001); original novel.
+Faraday, W. Barnard (2002). Pendragon. Green Knight Publishing. ISBN 978-1-928999-29-4. GKP6213. Historical novel of Celtic Arthur's resistance to the Saxons and Picts.
+One additional title in the series — a reprint of William Henry Babcock's 1898 novel Cian of the Chariots — was announced for 2002, but has not seen print.

@@ -1,0 +1,57 @@
+The Rubik's Clock is a mechanical puzzle invented and patented by Christopher C. Wiggs and Christopher J. Taylor. The Hungarian sculptor and professor of architecture Ernő Rubik bought the patent from them to market the product under his name.  It was first marketed in 1988.
+The Rubik's Clock is a two-sided puzzle, each side presenting nine clocks. There are four dials, one at each corner of the puzzle, each allowing the corresponding corner clock to be rotated directly. The corner clocks, unlike the other clocks, rotate on both sides of the puzzle simultaneously and can never be operated independently. Thus, the puzzle contains only 14 independent clocks.
+There are also four pins which span both sides of the puzzle; each pin arranged such that if it is "in" on one side, it is "out" on the other. The state of each pin (in or out) determines whether the adjacent corner clock is mechanically connected to the three other adjacent clocks on the front side or on the back side: thus the configuration of the pins determines which sets of clocks can be turned simultaneously by rotating a suitable dial.
+The aim of the puzzle is to set all nine clocks to 12 o'clock—straight up—on both sides of the puzzle simultaneously. A method to do so is to start by constructing a cross on both sides—at 12 o'clock—and then solving the corner clocks individually. Other viable speedsolving methods have been devised that always solve it in 14 moves or less. An example is the "7-Simul" method, which involves performing seven pairs of moves on the front and back of the clock simultaneously and requires mental calculation from the puzzle's initial position to determine some moves.
+The Rubik's Clock is one of the events recognized by the World Cube Association (WCA). On June 24, 2026, the WCA announced they would be removing Rubik's Clock from their selection of events sanctioned at official competitions, citing high proneness to incidents, difficulty of holding the event at competitions, spectator friendliness, and a desire to move the organization's identity away from "mechanical puzzles". The last competition to host the Rubik's Clock will be the WCA World Championship 2027.
+
+
+== Combinations ==
+Since there are 14 independent clocks with 12 settings each, there are a total of 1214 = 1,283,918,464,548,864 possible combinations for the clock faces. This does not account for the number of pin positions.
+Including pin positions, the total combinations is 1214 × 16 = 20,542,695,432,781,824 (approximately 20.5 quadrillion) combinations.
+God's number for the Rubik's Clock is 12.
+
+
+== Notation ==
+The puzzle is oriented with 12 o'clock on top, and either side in front. The following moves can be made:
+
+
+=== Pin movements ===
+UR (top-right): Move the top-right pin up.
+DR (bottom-right): Move the bottom-right pin up.
+DL (bottom-left): Move the bottom-left pin up.
+UL (top-left): Move the top-left pin up.
+U (both top): Move both top pins up.
+R (both right): Move both right pins up.
+D (both bottom): Move both bottom pins up.
+L (both left): Move both left pins up.
+ALL (all): Move all pins up.
+
+
+=== Wheel movements ===
+X+ (X clockwise turns): Turn a dial next to an up-position pin clockwise X times, then move all pins down.
+X− (X counter-clockwise turns): Turn a dial next to an up-position pin counter-clockwise X times, then move all pins down.
+
+
+=== Puzzle rotation ===
+y2: Flip the puzzle, then move all pins down.
+
+
+== Records ==
+The world record for a single solve is held by Lachlan Gibson of New Zealand with a time of 1.53 seconds, set at Hasty Hastings 2025 in Hastings, New Zealand.
+The world record for the Olympic average of five solves is held by Lachlan Gibson of New Zealand with an average of 2.14 seconds, set at GAN New Zealand Nationals 2026 in Wellington, New Zealand with times of 2.10, (2.07), 2.22, 2.09, and (2.33) seconds.
+
+
+=== Top 10 solvers by single solve ===
+
+
+=== Top 10 solvers by Olympic average of 5 solves ===
+
+
+=== Top 10 single solves ===
+
+
+=== Top 10 Olympic averages of 5 solves ===
+
+
+=== Non-human solving ===
+On Nov 21, 2024, a robot developed by Erez Borenshtein achieved a Guinness World Record by solving a Rubik's Clock in 0.443 seconds. This accomplishment was officially recognized by Guinness World Record as the fastest time for a robot to solve a Rubik's Clock. The record is documented on the Guinness World Records website.

@@ -1,0 +1,42 @@
+Chaturaji (meaning "four kings") is a four-player chess-like game. It was first described in detail c. 1030 by Al-Biruni in his book India.  Originally, this was a game of chance: the pieces to be moved were decided by rolling two dice. A diceless variant of the game was still played in India at the close of the 19th century.
+
+
+== History ==
+
+The ancient Indian epic Mahabharata contains a reference to a game which could be chaturaji:
+
+Presenting myself as a Brahmana, Kanka by name, skilled in dice and fond of play, I shall become a courtier of that high-souled king. And moving upon chess-boards beautiful pawns made of ivory, of blue and yellow and red and white hue, by throws of black and red dice, I shall entertain the king with his courtiers and friends.
+There is no certainty, however, whether the mentioned game is really a chess-like game like chaturaji, or a race game like Pachisi. The mention of a gaming board is absent from the critical edition of the text, indicating it is a later addition.
+
+I will become “Kanka,” a brahmin fond of gambling and reveling in dice, and I will be the high-hearted king’s games-playing courtier. I will set down cat’s-eye gem, gold and ivory game pieces on a gemstone gaming board, and cast beautiful black and red dice.
+At the end of the 18th century, Hiram Cox put forth a theory (later known as the Cox–Forbes theory) that chaturaji is a predecessor of chaturanga and hence the ancestor of modern chess. The theory was developed by Duncan Forbes in the late 19th century, and was endorsed in an even stronger version by Stewart Culin. This theory was rejected by H. J. R. Murray in 1913, however, and modern scholars have sided with Murray.  According to Forbes, this game is properly called chaturanga, which is also the name of a two-player game.  The term chaturaji refers to a position in the game comparable to checkmate in chess.  Forbes believed that the North and South players (Blue and Green) played as allies against the East and West players (Red and Yellow).
+
+
+== Rules ==
+
+
+=== Piece moves ===
+
+The game is played with pieces of four different colours as illustrated. Each player has four pieces on the back rank with four pawns in front of them on the second rank.  The four pieces are king, elephant, horse and boat (also ship or rukh in some sources).  The king moves like the chess king, the elephant like the chess rook and  the horse like the chess knight.  The boat corresponds to the chess bishop but has a more restricted range, like the alfil in shatranj.  The boat moves two squares diagonally in any direction (see diagram), jumping over the intervening square. This differs from most ancient chess-like games where it is the elephant that normally corresponds to the chess bishop. Player turns pass clockwise around the board.
+The pawn also moves as in chess, but does not have the option of an initial double-step move. Each of the four players' pawns moves and captures in a different direction along the board, as implied by the initial setup. For example, the red pawns which start on the g-file move left across the board, promoting on the a-file.  Also, pawn promotion rules are different: one must promote to the piece that starts on the same file (or rank) of the promotion square (king included), and, the piece promoted to must have been previously captured.
+
+
+=== Boat triumph ===
+
+When a boat moves such that a 2×2 square filled with boats is formed, it captures all three boats of the other players (see diagram). This rule is called vrihannauka or boat triumph.
+
+
+=== Sinhasana ===
+Whoever moves a King to enter the original square of another King is said to have gained a sinhasana. If a player gains a sinhasana on the allied player's throne (player whose pieces are opposite), they take control of both armies.
+
+
+=== Dice throws ===
+On each turn two dice are thrown. Early descriptions of the game do not agree about whether (six-sided) cubical or (four-sided) stick dice were used. However, H. J. R. Murray believes cubical dice to only be a substitute for oblong dice. Players were allowed to throw the dice in the air and catch them, exercising some control over the outcome. Pieces to be moved are determined by the die values (note that the stick dice had no 1 or 6):
+
+On each turn two moves can be made, one for each die. The same or two different pieces can be moved, and the player can skip one or both of their moves.
+
+
+=== Scoring ===
+There is no check or checkmate; the king can be captured like any other piece. The goal of the game is to collect as many points as possible. Points are scored by capturing opponents' pieces, according to this scale:
+
+A score of 54 points is awarded to a player who manages to capture all three opponents' kings while their own king remains on the board. This value is a sum of points of all pieces in three armies.

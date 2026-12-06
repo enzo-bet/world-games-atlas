@@ -1,0 +1,45 @@
+The Pyraminx () is a regular tetrahedron puzzle in the style of Rubik's Cube. It was made and patented by Uwe Mèffert after the original 3 layered Rubik's Cube by Ernő Rubik, and introduced by Tomy Toys of Japan (then the 3rd largest toy company in the world) in 1981.
+
+
+== Optimal solutions ==
+The maximum number of twists required to solve the Pyraminx is 11. There are 933,120 different positions (disregarding the trivial rotation of the tips), a number that is sufficiently small to allow a computer search for optimal solutions. The table below summarizes the result of such a search, stating the number p of positions that require n twists to solve the Pyraminx:
+
+
+== Records ==
+
+The world record single solve is 0.70 seconds, set by Clem Tucker of the United States at Dobbs Ferry Decathlon 2026. The world record average of five solves (excluding fastest and slowest) is 1.14 seconds, set by Lingkun Jiang (姜凌坤) of China at Zhengzhou Zest 2025.
+
+
+=== Top 10 solvers by single solve ===
+
+
+=== Top 10 solvers by Olympic average of 5 solves ===
+
+
+== Methods ==
+There are many methods for solving a Pyraminx. They can be split up into two main groups.
+1) V First Methods - In these methods, two or three edges are solved first, and a set of algorithms called Last 3 Edges (L3E) or Last 4 Edges (L4E) are used to solve the remainder of the puzzle, depending on how advanced the specific method is.
+2) Top First Methods - In these methods, three edges around a center piece are solved first, and the remainder of the puzzle is solved using a set of algorithms.
+Common V first methods:
+a) Layer by Layer - In this method, a face with all edges permuted is solved, and then the remaining puzzle is solved by a single algorithm from a set of 5.
+b) Algorithmic L4E and Intuitive L4E - L4E (or Last 4 Edges) is somewhat similar to Layer by Layer. The only difference is that only two edges are solved around three centers. Both of these methods solve the last four edges in the same step, hence the name. The difference is that Intuitive L4E requires a lot of visualization and "intuition" to solve the last four edges while algorithmic L4E uses a set of algorithms. Algorithmic L4E is generally used more at higher levels, although there are very fast Intuitive L4E users. It is also easy to transition between Intuitive L4E and Algorithmic L4E.
+Common top first methods:
+a) One Flip - This method uses two edges around one center solved and the third edge flipped. There are a total of six cases after this step, for which algorithms are memorized and executed. The third step involves using a common set of algorithms for all top first methods, also called Keyhole last layer, which involves 5 algorithms, four of them being the mirrors of each other.
+b) Keyhole - This method uses two edges in the right place around one center, and the third edge placed elsewhere on the puzzle. The centers of the fourth color are then solved using the slot formed by the non-permuted edge. The last step is solved using Keyhole last layer algorithms.
+c) OKA - In this method, one edge is oriented around two edges in the wrong place, but one of the edges that is in the wrong place belongs to the block itself. The last edge is found on the bottom layer, and a very simple algorithm is executed to get it in the right place, followed by keyhole last layer algorithms.
+Some other common top first methods are WO and Nutella.
+Many top Pyraminx speedsolvers only use V-first methods, as top-first methods are extremely clunky and outdated due to hardware.
+
+
+== Variations ==
+
+There are several variations of the puzzle. The simplest, Tetraminx, is equivalent to the (3x) Pyraminx but without the tips (see photo), resembling a truncated tetrahedron.  There also exist "higher-order" versions, such as the 4x Master Pyraminx (see photos) and the 5x Professor's Pyraminx.
+
+The Master Pyraminx has 4 layers and 16 triangles-per-face (compared to 3 layers and 9 triangles-per-face of the original), and is based on the Skewb Diamond mechanism.  This version has about 2.6817 × 1015 combinations.  The Master Pyraminx has
+
+4 "tips" (same as the original Pyraminx)
+4 "middle axials"  (same as the original Pyraminx)
+4 "centers" (similar to Rubik's Cube, none in the original Pyraminx)
+6 "inner edges" (similar to Rubik's Cube, none in the original Pyraminx)
+12 "outer edges" (2-times more than the 6 of the original Pyraminx)
+In summary, the Master Pyraminx has 30 "manipulable" pieces.  However, like the original, 8 of the pieces (the tips and middle axials) are fixed in position (relative to each other) and can only be rotated in place.  Also, the 4 centers are fixed in position and can only rotate (like the Rubik's Cube).  So there are only 18 (30-8-4) "truly movable" pieces; since this is 10% fewer than the 20 "truly movable" pieces of the Rubik's Cube, it should be no surprise that the Master Pyraminx has about 10,000 times fewer combinations than a Rubik's Cube (43 quintillion in the short scale or 43 trillion in the long scale). The Master Pyraminx can be solved in numerous ways: one is layer by layer like the original one or reducing it to a Jing pyraminx.
