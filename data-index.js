@@ -3,7 +3,7 @@ const EDU_TYPES = {
   board: { n: "Board games and chess variants", count: 301, min: 6, person: 0, f: ["Designer", "Publisher"] },
   rpg: { n: "Role-playing games", count: 173, min: 3, person: 0, f: ["Designer", "Publisher"] },
   trad: { n: "Traditional, children's and dice games", count: 89, min: 8, person: 0, f: ["Played with"] },
-  toy: { n: "Toys", count: 330, min: 10, person: 0, f: ["Made by", "Invented by"] },
+  toy: { n: "Toys", count: 305, min: 10, person: 0, f: ["Made by", "Invented by"] },
   puzzle: { n: "Puzzles", count: 139, min: 5, person: 0, f: ["Invented by"] },
   videogame: { n: "Famous video games", count: 311, min: 35, person: 0, f: ["Developer", "Platform", "Series"] },
   series: { n: "Video game series", count: 338, min: 10, person: 0, f: ["Developer", "Publisher"] },

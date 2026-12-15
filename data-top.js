@@ -54,16 +54,16 @@ window.EDU_TOP = {
 ["kite",42861,0,"Go fly a kite (7511318416).jpg","Kite",119,"",0,"","aerodyne|flying toy|aircraft class|toy|unpowered aircraft","" ,""],
 ["doll",168658,0,"Chợ Bến Thành2.JPG","Doll",97,"",0,"","toy|perceptible physical object|genre of sculpture|artificial physical object|physical model","" ,""],
 ["top",23856,0,"SaseboKoma1582.jpg","Spinning top",87,"",0,"","toy|gyroscope|whirligig","" ,""],
-["dildo",10801,0,"LGBT history museum.jpg","Dildo",74,"",0,"","sex toy|phallus","" ,""],
 ["Lego",170484,1949,"LEGO logo.svg","Lego",71,"",0,"Denmark","brand|toy","The Lego Group" ,"Ole Kirk Christiansen"],
 ["marble",200199,0,"Biglie.jpg","Marble (toy)",69,"",0,"","ball|toy","" ,""],
 ["matryoshka doll",17297,0,"Russian-Matroshka no bg.jpg","Matryoshka doll",68,"",0,"","souvenir|nesting doll|cultural icon","" ,"Vasily Zvyozdochkin"],
 ["kaleidoscope",180049,1816,"Gambar kaleidoskop warna-warni.jpg","Kaleidoscope",67,"",0,"","optical toy|optical instrument","" ,"David Brewster"],
 ["yo-yo",183621,-499,"Wooden yo-yo.jpg","Yo-yo",65,"",0,"","game of skill|toy|circus arts|hobby","" ,""],
 ["marionette",189888,0,"PloenMarionetten 1.jpg","Marionette",61,"",0,"","puppet","" ,""],
-["sex toy",10816,0,"Funtoys vibrators byfunfactory2.jpg","Sex toy",60,"",0,"","toy|erotic product","" ,""],
 ["teddy bear",213477,0,"Teddy bear early 1900s - Smithsonian Museum of Natural History.jpg","Teddy bear",60,"",0,"","toy animal|stuffed toy","" ,""],
-["Labubu",131324035,2015,"","Labubu",58,"",0,"People's Republic of China","stuffed toy|brand|internet meme","" ,"Kasing Lung"]
+["Labubu",131324035,2015,"","Labubu",58,"",0,"People's Republic of China","stuffed toy|brand|internet meme","" ,"Kasing Lung"],
+["fidget spinner",29279406,2016,"FidgetSpinner.jpg","Fidget spinner",55,"",0,"","top","" ,""],
+["association football ball",12252328,0,"Fußball auf Rasen (40259829870).jpg","Ball (association football)",53,"",0,"","soccer product|football|product category","" ,""]
   ],
   "puzzle": [
 ["riddle",47054,0,"Quarry Visitor Center footbridge riddle, Sep 17.jpg","Riddle",119,"",0,"","game genre|word game|puzzle",""],
